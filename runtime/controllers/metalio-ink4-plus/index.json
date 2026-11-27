@@ -1,0 +1,87 @@
+{
+  "id": "metalio-ink4-plus",
+  "name": "CloudZao INK4 Plus",
+  "sku": "INK4 Plus",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "metalio-ink4-plus"
+  ],
+  "knowledgeUrl": "./knowledge/metalio-ink4-plus.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "metalio-ink4-plus",
+    "flashMb": 16,
+    "psramMb": 16,
+    "status": "partial",
+    "psramMbBasis": "simulation",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "readme",
+      "title": "Metalio INK4 Plus · readme",
+      "url": "https://raw.githubusercontent.com/CloudZao/Metalio-E-INK4-Plus/ad8edf4150a688737c0d7c00cae4413079b262ef/README_zn.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/CloudZao/Metalio-E-INK4-Plus/ad8edf4150a688737c0d7c00cae4413079b262ef/README_zn.md",
+      "kind": "source-code",
+      "status": "fetched",
+      "fetchedAt": "2026-10-27T09:12:36Z",
+      "bytes": 30234,
+      "sha256": "12b81443693f9897bdd1c7d9cdfce6159d8e871bdbcde32e6ae9ba4696108d03",
+      "archiveName": "ink4-plus-readme.md",
+      "mediaType": "text/plain",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "id": "manufacturer-cad",
+      "productId": "metalio-ink4-plus",
+      "title": "无名科技Nologo · 官方外观模型",
+      "url": "https://makerworld.com.cn/zh/models/3093684-metalio-e-ink4-plus47ying-cun-mo-shui-ping-yue-du",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "source.step",
+      "downloadFileName": "Metalio+E-INK4+Plus47英寸墨水屏阅读器外观.step",
+      "fetchedAt": "2026-10-27T09:53:12Z",
+      "mediaType": "model/step",
+      "bytes": 2085461,
+      "sha256": "1b7de09079b4cffdfac438181294385935ff89cfe45c200c1c3aca3ff05fd2d5",
+      "acquisition": {
+        "method": "download button in authenticated browser",
+        "note": "Public model page is the download locator; temporary download URLs and account data are not retained."
+      },
+      "license": "CC-BY-NC-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "publisher": "无名科技Nologo",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "id": "repository-history-20261123",
+      "title": "Official repository earliest reachable commit (chronology proxy)",
+      "url": "https://api.github.com/repos/CloudZao/Metalio-E-INK4-Plus/commits/9e0a18e15345318a4831dab04c37569deb94cf90",
+      "resolvedUrl": "https://api.github.com/repos/CloudZao/Metalio-E-INK4-Plus/commits/9e0a18e15345318a4831dab04c37569deb94cf90",
+      "kind": "repository-history",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T17:18:05Z",
+      "bytes": 5234,
+      "sha256": "b1ddda6b3bd155718b015d70c7128fb89d70cec497909caef8fffad703e8e66a",
+      "mediaType": "application/json; charset=utf-8",
+      "archiveName": "metalio-ink4-plus-first-commit.json",
+      "revision": {
+        "commit": "9e0a18e15345318a4831dab04c37569deb94cf90"
+      },
+      "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date.",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/metalio-ink4-plus/model.json",
+    "status": "partial"
+  },
+  "defaultFirmwareId": "metalio-ink4-plus-official"
+}

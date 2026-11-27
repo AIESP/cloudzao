@@ -1,0 +1,86 @@
+{
+  "id": "metalio-ink4",
+  "name": "CloudZao INK4",
+  "sku": "INK4",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "metalio-ink4"
+  ],
+  "knowledgeUrl": "./knowledge/metalio-ink4.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "metalio-ink4",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "readme",
+      "title": "Metalio INK4 · readme",
+      "url": "https://raw.githubusercontent.com/CloudZao/Metalio-E-INK4/d12f481f4a42420634bb56a928f3959a977367d4/README_zn.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/CloudZao/Metalio-E-INK4/d12f481f4a42420634bb56a928f3959a977367d4/README_zn.md",
+      "kind": "source-code",
+      "status": "fetched",
+      "fetchedAt": "2026-10-27T09:12:35Z",
+      "bytes": 30252,
+      "sha256": "5e0afb8ea99e5d1e98b3247e5ed0c85ad13e62a29372f3f5ba52986388c8ec6d",
+      "archiveName": "ink4-readme.md",
+      "mediaType": "text/plain",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "id": "manufacturer-cad",
+      "productId": "metalio-ink4",
+      "title": "无名科技Nologo · 官方外观模型",
+      "url": "https://makerworld.com.cn/zh/models/2978913-metalio-e-lnk4-aimo-shui-ping-yue-du-qi-mo-xing",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "source.stl",
+      "downloadFileName": "Metalio+E-lNK4+AI墨水屏阅读器模型.stl",
+      "fetchedAt": "2026-10-27T09:53:12Z",
+      "mediaType": "model/stl",
+      "bytes": 7770384,
+      "sha256": "0b3048cbd8b71bd357f7d7529b1094d4f9e27272cb087e72e57571e69edca501",
+      "acquisition": {
+        "method": "download button in authenticated browser",
+        "note": "Public model page is the download locator; temporary download URLs and account data are not retained."
+      },
+      "license": "CC-BY-NC-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "publisher": "无名科技Nologo",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "id": "repository-history-20261123",
+      "title": "Official repository earliest reachable commit (chronology proxy)",
+      "url": "https://api.github.com/repos/CloudZao/Metalio-E-INK4/commits/f26790a6557f6dd7240638fb71ab1eff036042d6",
+      "resolvedUrl": "https://api.github.com/repos/CloudZao/Metalio-E-INK4/commits/f26790a6557f6dd7240638fb71ab1eff036042d6",
+      "kind": "repository-history",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T17:18:14Z",
+      "bytes": 6228,
+      "sha256": "e30a88012ee86693f6b893d1c4e3154f08268146ba9c4af4f3ba18199613f4a4",
+      "mediaType": "application/json; charset=utf-8",
+      "archiveName": "metalio-ink4-first-commit.json",
+      "revision": {
+        "commit": "f26790a6557f6dd7240638fb71ab1eff036042d6"
+      },
+      "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date.",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/metalio-ink4/model.json",
+    "status": "partial"
+  },
+  "defaultFirmwareId": "metalio-ink4-official"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "cloudzao-claw-154",
+  "name": "CloudZao Claw 1.54",
+  "sku": "Metalio-Claw-1.54",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "cloudzao-claw-154"
+  ],
+  "knowledgeUrl": "./knowledge/cloudzao-claw-154.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "cloudzao-claw-154",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "claw154-readme",
+      "title": "CloudZao Claw 1.54 · README_zn.md",
+      "url": "https://raw.githubusercontent.com/CloudZao/Metalio-Claw-1.54/ba2fcbde5cd7c42e6f684aea64bed63951309684/README_zn.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/CloudZao/Metalio-Claw-1.54/ba2fcbde5cd7c42e6f684aea64bed63951309684/README_zn.md",
+      "kind": "official-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T17:12:33.536385Z",
+      "bytes": 12178,
+      "sha256": "bc80339d6c17ecaecfc4023862c3d2f10163e5e6ef5ee290745b7f703a04968e",
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "claw154-readme.source",
+      "revision": {
+        "repository": "CloudZao/Metalio-Claw-1.54",
+        "commit": "ba2fcbde5cd7c42e6f684aea64bed63951309684",
+        "path": "README_zn.md"
+      },
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "repository-history-20261123",
+      "title": "Official repository earliest reachable commit (chronology proxy)",
+      "url": "https://api.github.com/repos/CloudZao/Metalio-Claw-1.54/commits/b574e5fdba3f105c14ed2eb6e86dede96c36b192",
+      "resolvedUrl": "https://api.github.com/repos/CloudZao/Metalio-Claw-1.54/commits/b574e5fdba3f105c14ed2eb6e86dede96c36b192",
+      "kind": "repository-history",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T17:18:18Z",
+      "bytes": 4644,
+      "sha256": "cc10e9f6cd51c8026c9c757a7e39b70223aefcf55827cee61e6a2be2382e96fb",
+      "mediaType": "application/json; charset=utf-8",
+      "archiveName": "cloudzao-claw-154-first-commit.json",
+      "revision": {
+        "commit": "b574e5fdba3f105c14ed2eb6e86dede96c36b192"
+      },
+      "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date.",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/cloudzao-claw-154/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "notes": "单张精确SKU官方图片估算前盖；厚度、背面与内部未知，非1:1厂家CAD。"
+  },
+  "defaultFirmwareId": "cloudzao-claw-154-official"
+}

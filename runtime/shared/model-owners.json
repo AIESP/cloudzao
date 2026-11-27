@@ -1,0 +1,30 @@
+{
+  "cloudzao-claw-154": [
+    {
+      "brand": "cloudzao",
+      "role": "controllers",
+      "id": "cloudzao-claw-154"
+    }
+  ],
+  "cloudzao-claw4": [
+    {
+      "brand": "cloudzao",
+      "role": "controllers",
+      "id": "cloudzao-claw4"
+    }
+  ],
+  "metalio-ink4": [
+    {
+      "brand": "cloudzao",
+      "role": "controllers",
+      "id": "metalio-ink4"
+    }
+  ],
+  "metalio-ink4-plus": [
+    {
+      "brand": "cloudzao",
+      "role": "controllers",
+      "id": "metalio-ink4-plus"
+    }
+  ]
+}
