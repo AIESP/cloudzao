@@ -376,7 +376,7 @@
     {
       "id": "pcb-main",
       "kind": "pcb-placeholder",
-      "basis": "unknown",
+      "basis": "conservative UNKNOWN envelope excludes measured occupied manufacturer CAD at this layer; not an actual PCB outline",
       "sourceIds": [
         "manufacturer-cad"
       ],
@@ -390,9 +390,57 @@
           0,
           0,
           0
-        ]
+        ],
+        "shape": "polygon",
+        "outlineMm": [
+          [
+            -31.366316614567943,
+            -54.094998835235785
+          ],
+          [
+            -31.366316614567943,
+            54.094998835235785
+          ],
+          [
+            31.366316614567943,
+            54.094998835235785
+          ],
+          [
+            31.366316614567943,
+            -54.094998835235785
+          ]
+        ],
+        "holesMm": [
+          [
+            [
+              10.247952651977538,
+              -41.224999237060544
+            ],
+            [
+              -9.454154205322265,
+              -41.224999237060544
+            ],
+            [
+              -9.454154205322265,
+              -47.854853820800784
+            ],
+            [
+              10.247952651977538,
+              -47.854853820800784
+            ]
+          ]
+        ],
+        "labelSizeMm": [
+          30,
+          7
+        ],
+        "labelOffsetMm": [
+          0,
+          0
+        ],
+        "labelSide": "both"
       },
-      "notes": "External CAD is not PCB layout; conservative blank UNKNOWN placeholder."
+      "notes": "Preserves UNKNOWN on both sides. Cutouts exclude the measured intersections plus 0.2 mm chosen visualization clearance. This is a fitted placeholder, not evidence for real board edge, mounting, traces or thickness."
     },
     {
       "id": "cover-print",
@@ -537,6 +585,12 @@
       "generator": "tools/repair-cloudzao-round2-20261201.py",
       "baseModelSha256": "96241185c1e6ed885ab1785512a1c790f680e4e3469de00063b82fd49ef54b10",
       "status": "source-based exterior repair; full calibration incomplete"
+    },
+    "followup": {
+      "generator": "tools/repair-cloudzao-followup-20261202.py",
+      "baseModelSha256": "a4c6e7eebaf838f1fe652ab051663c38708316b1169624c72377981781a903f6",
+      "sourceGeometryUnchanged": true,
+      "basis": "quantified intersection of UNKNOWN placeholder with preserved manufacturer solids"
     }
   },
   "limitations": [

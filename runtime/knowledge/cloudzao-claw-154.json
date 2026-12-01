@@ -9,7 +9,7 @@
     "claw154-readme",
     "claw154-board"
   ],
-  "updatedAt": "2026-11-22T17:30:23Z",
+  "updatedAt": "2026-12-01T17:55:08Z",
   "hardwareRevision": "unspecified; source board metalio-claw-1.54 at ba2fcbde5cd7c42e6f684aea64bed63951309684",
   "identity": {
     "manufacturer": "CloudZao",
@@ -233,6 +233,132 @@
         "repository-history-20261123"
       ],
       "notes": "最早可达提交；不证明上市时间或首次公开披露时间。"
+    },
+    {
+      "id": "model-artifact-binding-round04",
+      "label": "当前派生模型与几何文件绑定",
+      "value": {
+        "modelUrl": "./assets/cloudzao-claw-154/model.json",
+        "modelJsonSha256": "f94280243a1e3d42c907e080b26bfccb5f2befb2a9f9239c5e95d53c7e725106",
+        "binaryUrl": "./assets/cloudzao-claw-154/geometry.bin",
+        "storedBinarySha256": "8e28595b370c987135a4611f7effd45382ceb5400255ee4bd4ace08376d653f1",
+        "binaryCompression": "none",
+        "decodedBinarySha256": "8e28595b370c987135a4611f7effd45382ceb5400255ee4bd4ace08376d653f1",
+        "evidenceCommit": "0ceea1904fe408e676c757e06a139a4d50a599be",
+        "fullPhysicalAssemblyVerified": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "claw154-product-photo",
+        "claw154-left-top-20261201",
+        "claw154-manual-04-20261201"
+      ],
+      "method": "从本次固定的本地 model.json 和其声明二进制逐字节计算 SHA-256，并对照 0ceea190 修复证据；来源引用说明原始外观依据，不代表厂家发布/认证这些派生文件。",
+      "notes": "仅绑定本次模型文件身份；不修改此前固件/运行验证，也不将局部相交消除当作完整机械装配。",
+      "uncertainty": "基于宣传图/官网产品图的展示模型；文件哈希确定，实体尺寸、深度与装配公差未标定。"
+    },
+    {
+      "id": "screen-enclosure-preview-round04",
+      "label": "显示面与前组件的当前展示几何",
+      "value": {
+        "displaySizeMm": [
+          27.659188852892992,
+          27.659188852892992
+        ],
+        "displayPositionMm": [
+          0,
+          3.5,
+          10.82
+        ],
+        "frontBoundsZMm": [
+          10.550000190734863,
+          10.829999923706055
+        ],
+        "centerAndFourInsideEdges": [
+          {
+            "xyMm": [
+              0,
+              3.5
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          },
+          {
+            "xyMm": [
+              -13.809594426446496,
+              3.5
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          },
+          {
+            "xyMm": [
+              13.809594426446496,
+              3.5
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          },
+          {
+            "xyMm": [
+              0,
+              -10.309594426446496
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          },
+          {
+            "xyMm": [
+              0,
+              17.309594426446495
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          }
+        ],
+        "physicalStackVerified": false,
+        "apertureAxisEdgesMm": [
+          [
+            13.829594612121582,
+            3.5,
+            10.690000057220459
+          ],
+          [
+            -13.829594612121582,
+            3.5,
+            10.690000057220459
+          ],
+          [
+            0.0,
+            17.329593658447266,
+            10.690000057220459
+          ],
+          [
+            0.0,
+            -10.329594612121582,
+            10.690000057220459
+          ]
+        ],
+        "backingUnderlapMm": [
+          0.19999981432491332,
+          0.19999981432491332,
+          0.20000076799922795,
+          0.19999981432491332
+        ],
+        "displayBehindCoverFrontMm": 0.009999923706054403,
+        "backingTopBelowDisplayMm": 0.004999999999999005,
+        "sourceGeometryPreservedThisFollowup": true,
+        "methodScope": "当前模型中的 AA、前组件局部平面与覆盖量，不是实机层叠尺寸或制造公差"
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "claw154-product-photo",
+        "claw154-left-top-20261201",
+        "claw154-manual-04-20261201"
+      ],
+      "method": "读取 model.json、最终网格及 numeric-checks.json 的中心/四边采样、开口轴线和背托覆盖量。",
+      "notes": "显示有效区、玻璃/盖板、屏幕模组及前光的真实厚度与固定支撑未获证实。",
+      "uncertainty": "基于宣传图/官网产品图的展示模型；文件哈希确定，实体尺寸、深度与装配公差未标定。"
     }
   ],
   "revisions": [],
@@ -510,6 +636,58 @@
         "commit": "b574e5fdba3f105c14ed2eb6e86dede96c36b192"
       },
       "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date."
+    },
+    {
+      "id": "claw154-manual-04-20261201",
+      "url": "https://metalio.cloudzao.com/docs/ink154/4.png",
+      "resolvedUrl": "https://metalio.cloudzao.com/docs/ink154/4.png",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T08:22:06.905522Z",
+      "bytes": 28843,
+      "sha256": "f612bae6da4f689ddf98ff867ea24df738d35a417d95664577d52005079db0e2",
+      "mediaType": "image/png",
+      "archiveName": "claw154-manual-04.png",
+      "kind": "manufacturer-product-illustration",
+      "title": "CLAW 1.54 official manual layout"
+    },
+    {
+      "id": "claw154-left-top-20261201",
+      "url": "https://cloudzaoai.oss-rg-china-mainland.aliyuncs.com/metalio/2026/08/20/9abb4abe8467481fa12f0f744678fb40.png",
+      "resolvedUrl": "https://cloudzaoai.oss-rg-china-mainland.aliyuncs.com/metalio/2026/08/20/9abb4abe8467481fa12f0f744678fb40.png",
+      "fetchedAt": "2026-12-01T10:21:25.864164Z",
+      "bytes": 571624,
+      "sha256": "d53d24c4942e7917f01a076ad6c93885ac8d329c7f3b592b6aa10c42f471dffa",
+      "mediaType": "image/png",
+      "status": "fetched",
+      "title": "CLAW 1.54 left/top enclosure photograph",
+      "checkedAt": "2026-12-01",
+      "kind": "manufacturer-documentation",
+      "archiveName": "claw154-burner-candidate.png"
+    },
+    {
+      "id": "claw154-official-product-image-20261201",
+      "url": "https://metalio.cloudzao.com/assets/DZEmEkFC.png",
+      "resolvedUrl": "https://metalio.cloudzao.com/assets/DZEmEkFC.png",
+      "fetchedAt": "2026-12-01T10:21:26.981766Z",
+      "bytes": 1347293,
+      "sha256": "4ad824db25e8593b8bec4e04b65e0a1a830a1981b5d267f2c2d9847d769e3d3f",
+      "mediaType": "image/png",
+      "status": "fetched",
+      "title": "CLAW 1.54 official product image",
+      "checkedAt": "2026-12-01",
+      "kind": "manufacturer-documentation",
+      "archiveName": "claw154-product-website.png"
+    },
+    {
+      "id": "official-product-map",
+      "url": "https://metalio.cloudzao.com/assets/BsiS1OQu.js",
+      "resolvedUrl": "https://metalio.cloudzao.com/assets/BsiS1OQu.js",
+      "mediaType": "application/javascript",
+      "status": "linked",
+      "title": "CloudZao product identity to image mapping",
+      "checkedAt": "2026-12-01",
+      "kind": "manufacturer-documentation",
+      "notes": "此前实际抓取的时间、字节数与哈希保留在模型来源/采集回执中，但未保留可核验原始正文文件。本知识记录按 linked 提供，不虚构 archiveName 或再次抓取。"
     }
   ],
   "assets": [
@@ -519,6 +697,13 @@
       "role": "manufacturer reference photo",
       "url": "https://raw.githubusercontent.com/CloudZao/Metalio-Claw-1.54/ba2fcbde5cd7c42e6f684aea64bed63951309684/images/product.jpg",
       "localUrl": "./assets/cloudzao-claw-154/reference-front-oblique.jpg"
+    },
+    {
+      "id": "current-derived-model",
+      "sourceId": "claw154-product-photo",
+      "role": "source-derived-model; hash bound in model-artifact-binding-round04",
+      "url": "https://raw.githubusercontent.com/CloudZao/Metalio-Claw-1.54/ba2fcbde5cd7c42e6f684aea64bed63951309684/images/product.jpg",
+      "localUrl": "./assets/cloudzao-claw-154/model.json"
     }
   ],
   "unknowns": [
@@ -531,7 +716,7 @@
         "claw154-readme",
         "claw154-repository-tree"
       ],
-      "notes": "未找到尺寸图；照片推算仅覆盖前盖投影。"
+      "notes": "未找到尺寸图；照片推算仅覆盖前盖投影。 后续官网绑定左/顶图支持22±3 mm厚度估算；35.7×42.8 mm前盖仍由标称屏幕尺度推算，非厂家尺寸。"
     },
     {
       "id": "physical-button-locations",
@@ -540,9 +725,12 @@
       "basis": "unknown",
       "sourceIds": [
         "claw154-readme",
-        "claw154-repository-tree"
+        "claw154-repository-tree",
+        "claw154-product-photo",
+        "claw154-left-top-20261201",
+        "claw154-manual-04-20261201"
       ],
-      "notes": "官方唯一斜前图未足够展示；不把调试控件位置当成硬件位置。"
+      "notes": "官方唯一斜前图未足够展示；不把调试控件位置当成硬件位置。 后续官网手册与型号绑定侧图已提供PWR照片估计位置；GPIO0 BOOT的真实可达性/位置和PWR精确装配仍未知。"
     },
     {
       "id": "pcb-layout",
@@ -620,15 +808,41 @@
         "claw154-repository-tree"
       ],
       "notes": "仓库包含sc7a20h源文件，但本型号board初始化未创建它；不将备用源码当成实物BOM。"
+    },
+    {
+      "id": "screen-enclosure-stack",
+      "label": "屏幕模组、玻璃/盖板、前光与外壳的真实层叠和固定",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "claw154-product-photo",
+        "claw154-left-top-20261201",
+        "claw154-manual-04-20261201"
+      ],
+      "notes": "当前 AA/前组件/背托数值是展示几何；缺完整本 SKU 层叠图、装配厚度与固定支撑依据。局部穿插已消除也不证明真实层叠完成。"
+    },
+    {
+      "id": "connector-mechanical-fit",
+      "label": "实际连接器型号、隐藏卡座与插合尺寸",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "claw154-product-photo",
+        "claw154-left-top-20261201",
+        "claw154-manual-04-20261201"
+      ],
+      "notes": "已定位的口沿、法向及承载刚体不能证明具体插座料号、隐藏接点中心/针1、插合深度或完整PCB安装；本轮没有提升电气或固件兼容结论。"
     }
   ],
   "collectionNotes": [
     "资料抓取以sources中UTC时间和固定commit为准；SKU旧名保留，展示品牌按用户确认改为CloudZao。",
-    "公开树检查未见STEP/STL/3MF/KiCad等模型。只取得单一官方产品图，启用明确标记的外观粗模。",
-    "运行范围：真实S3 SPI3路由→ST7789 framebuffer、GPIO13背光/18复位、I2C41/42@0x15轮询触控、BOOT0/电源47、盖板previous/home/next。",
+    "历史检查（截至 2026-11-22T17:30:23Z）：公开树检查未见STEP/STL/3MF/KiCad等模型。只取得单一官方产品图，启用明确标记的外观粗模。",
+    "运行范围：真实S3 SPI3路由→ST7789 framebuffer、GPIO13背光/18复位、I2C41/42@0x15轮询触控、BOOT0/电源47、盖板previous/home/alice",
     "已运行2项board与3项真实Xtensa寄存器诊断；不是完整官方固件启动报告。",
     "未实现或未验证：ES8311音频寄存器、ML307蜂窝、云账户/翻译/生成服务、物理关机/电池电量、硬件刷写、手势/扫描时序/实机几何。",
     "未发现microSD卡槽依据；本型号不声明TF卡，不从其他Claw/INK产品继承。",
-    "官方烧录站另有名称Metalio 1.54、型号id35的不同视角图片，但无精确SKU/硬件版次绑定；仅在model-plan的sourceSearch记录候选，不据此推定机械尺寸或侧键功能。"
+    "历史检查（截至 2026-11-22T17:30:23Z）：官方烧录站另有名称Metalio 1.54、型号id35的不同视角图片，但无精确SKU/硬件版次绑定；仅在model-plan的sourceSearch记录候选，不据此推定机械尺寸或侧键功能。",
+    "后续官网产品映射明确将左/顶照片绑定CLAW1.54，PWR已按照片估算定位，新增侧孔/顶孔；22±3 mm厚度为图像估算。0ceea190复核未得到GPIO0空间证据，未将未标用途小孔猜成BOOT；本轮模型文件保持此前修复状态。",
+    "当前模型哈希、二进制哈希及屏幕/外壳限制已同步；此前来源、事实、硬件修订和运行验收身份保留。此次知识同步未复跑浏览器或固件，也不新增实机验证。"
   ]
 }

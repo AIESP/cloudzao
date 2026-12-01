@@ -9,7 +9,7 @@
     "claw4-readme",
     "claw4-board"
   ],
-  "updatedAt": "2026-11-22T17:29:31Z",
+  "updatedAt": "2026-12-01T17:55:08Z",
   "hardwareRevision": "unspecified physical revision; pinned default NV3051F build",
   "identity": {
     "manufacturer": "CloudZao",
@@ -378,6 +378,130 @@
         "repository-history-20261123"
       ],
       "notes": "最早可达提交；不证明上市时间或首次公开披露时间。"
+    },
+    {
+      "id": "model-artifact-binding-round04",
+      "label": "当前派生模型与几何文件绑定",
+      "value": {
+        "modelUrl": "./assets/cloudzao-claw4/model.json",
+        "modelJsonSha256": "11d7632ec9a5f4c5fa0444d67f69e6e08df2f7c3c026368a1c88c91966cbca8c",
+        "binaryUrl": "./assets/cloudzao-claw4/geometry.bin.gz",
+        "storedBinarySha256": "2f665fa33a446b30399fddff1d112931edb9de9c2df8adbfc913c9271c797d4c",
+        "binaryCompression": "gzip",
+        "decodedBinarySha256": "4886dd75eaa8da3170346a8eef841cc9542839cdf20e2db542abb2b93f3178c2",
+        "evidenceCommit": "0ceea1904fe408e676c757e06a139a4d50a599be",
+        "fullPhysicalAssemblyVerified": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "claw4-photo-front-back",
+        "claw4-manual-01-20261201"
+      ],
+      "method": "从本次固定的本地 model.json 和其声明二进制逐字节计算 SHA-256，并对照 0ceea190 修复证据；来源引用说明原始外观依据，不代表厂家发布/认证这些派生文件。",
+      "notes": "仅绑定本次模型文件身份；不修改此前固件/运行验证，也不将局部相交消除当作完整机械装配。",
+      "uncertainty": "基于宣传图/官网产品图的展示模型；文件哈希确定，实体尺寸、深度与装配公差未标定。"
+    },
+    {
+      "id": "screen-enclosure-preview-round04",
+      "label": "显示面与前组件的当前展示几何",
+      "value": {
+        "displaySizeMm": [
+          70.94402335644631,
+          70.94402335644631
+        ],
+        "displayPositionMm": [
+          0,
+          0,
+          5.390000095367432
+        ],
+        "frontBoundsZMm": [
+          5.0,
+          5.400000095367432
+        ],
+        "centerAndFourInsideEdges": [
+          {
+            "xyMm": [
+              0,
+              0
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          },
+          {
+            "xyMm": [
+              -35.45201167822315,
+              0
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          },
+          {
+            "xyMm": [
+              35.45201167822315,
+              0
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          },
+          {
+            "xyMm": [
+              0,
+              -35.45201167822315
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          },
+          {
+            "xyMm": [
+              0,
+              35.45201167822315
+            ],
+            "localCoverFrontMm": null,
+            "displayOffsetMm": null
+          }
+        ],
+        "physicalStackVerified": false,
+        "apertureAxisEdgesMm": [
+          [
+            35.47201156616211,
+            0.0,
+            5.200000047683716
+          ],
+          [
+            -35.47201156616211,
+            0.0,
+            5.200000047683716
+          ],
+          [
+            0.0,
+            35.47201156616211,
+            5.200000047683716
+          ],
+          [
+            0.0,
+            -35.47201156616211,
+            5.200000047683716
+          ]
+        ],
+        "backingUnderlapMm": [
+          0.20000011206104773,
+          0.20000011206104773,
+          0.20000011206104773,
+          0.20000011206104773
+        ],
+        "displayBehindCoverFrontMm": 0.009999999999999787,
+        "backingTopBelowDisplayMm": 0.004999999999999893,
+        "sourceGeometryPreservedThisFollowup": false,
+        "methodScope": "当前模型中的 AA、前组件局部平面与覆盖量，不是实机层叠尺寸或制造公差"
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "claw4-photo-front-back",
+        "claw4-manual-01-20261201"
+      ],
+      "method": "读取 model.json、最终网格及 numeric-checks.json 的中心/四边采样、开口轴线和背托覆盖量。",
+      "notes": "显示有效区、玻璃/盖板、屏幕模组及前光的真实厚度与固定支撑未获证实。",
+      "uncertainty": "基于宣传图/官网产品图的展示模型；文件哈希确定，实体尺寸、深度与装配公差未标定。"
     }
   ],
   "revisions": [],
@@ -524,6 +648,19 @@
         "commit": "387bb0f5abc1bdf9da3eecb1abca8964933fde38"
       },
       "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date."
+    },
+    {
+      "id": "claw4-manual-01-20261201",
+      "url": "https://metalio.cloudzao.com/docs/manual/image1.png",
+      "resolvedUrl": "https://metalio.cloudzao.com/docs/manual/image1.png",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T08:21:41.150633Z",
+      "sha256": "6c94e9739b7ad6582bf13c1e61d66bda339f35699950c6e837e703a2cd4f56ee",
+      "bytes": 54718,
+      "mediaType": "image/png",
+      "archiveName": "claw4-manual-01.png",
+      "kind": "manufacturer-product-illustration",
+      "title": "Claw4 official enclosure layout"
     }
   ],
   "assets": [
@@ -540,6 +677,13 @@
       "role": "manufacturer-product-illustration",
       "url": "https://raw.githubusercontent.com/CloudZao/MetalioClaw4/ca3aa3fa027ff7dad2adf0c2d03c4f24aa838950/images/product2.jpg",
       "localUrl": "./assets/cloudzao-claw4/reference-front-back.jpg"
+    },
+    {
+      "id": "current-derived-model",
+      "sourceId": "claw4-photo-front-back",
+      "role": "source-derived-model; hash bound in model-artifact-binding-round04",
+      "url": "https://raw.githubusercontent.com/CloudZao/MetalioClaw4/ca3aa3fa027ff7dad2adf0c2d03c4f24aa838950/images/product2.jpg",
+      "localUrl": "./assets/cloudzao-claw4/model.json"
     }
   ],
   "unknowns": [
@@ -608,6 +752,28 @@
         "claw4-board"
       ],
       "notes": "仓库提供官方固件及烧录资料，具体出货版本未确认；由本次固件审计另列。"
+    },
+    {
+      "id": "screen-enclosure-stack",
+      "label": "屏幕模组、玻璃/盖板、前光与外壳的真实层叠和固定",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "claw4-photo-front-back",
+        "claw4-manual-01-20261201"
+      ],
+      "notes": "当前 AA/前组件/背托数值是展示几何；缺完整本 SKU 层叠图、装配厚度与固定支撑依据。局部穿插已消除也不证明真实层叠完成。"
+    },
+    {
+      "id": "connector-mechanical-fit",
+      "label": "实际连接器型号、隐藏卡座与插合尺寸",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "claw4-photo-front-back",
+        "claw4-manual-01-20261201"
+      ],
+      "notes": "已定位的口沿、法向及承载刚体不能证明具体插座料号、隐藏接点中心/针1、插合深度或完整PCB安装；本轮没有提升电气或固件兼容结论。"
     }
   ],
   "collectionNotes": [
@@ -615,6 +781,8 @@
     "品牌显示采用 CloudZao，保留 Metalio 名称作为历史身份；不修改厂家仓库路径。",
     "宣传多视角图是厂家产品图，未证实是实拍；模型属于外观近似，不是厂家CAD或制造文件。",
     "P4内核现有DSI地址只有未实现外设标签；不复用Waveshare SPI屏或其他板型。",
-    "官方固件、小智及出厂用途调查由固件目录中的本设备条目和统一审计维护。"
+    "官方固件、小智及出厂用途调查由固件目录中的本设备条目和统一审计维护。",
+    "0ceea190将单个实心扬声暗块改为官网图可辨的两排各7个实际孔，并补USB两侧2个用途未知孔、SIM+TF托盘壳体避让/圆角边/退卡孔。数量与位置依据本SKU图，孔径/节距/深度和内侧暗面仍为估算；扩展针数/节距、隐藏卡座和完整装配未知。",
+    "当前模型哈希、二进制哈希及屏幕/外壳限制已同步；此前来源、事实、硬件修订和运行验收身份保留。此次知识同步未复跑浏览器或固件，也不新增实机验证。"
   ]
 }

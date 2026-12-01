@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "readme"
   ],
-  "updatedAt": "2026-11-22T17:18:18Z",
+  "updatedAt": "2026-12-01T17:55:08Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "CloudZao",
@@ -335,6 +335,97 @@
         "repository-history-20261123"
       ],
       "notes": "实际发售日期仍未知；不能将 Git 提交日期等同于硬件上市日期。"
+    },
+    {
+      "id": "model-artifact-binding-round04",
+      "label": "当前派生模型与几何文件绑定",
+      "value": {
+        "modelUrl": "./assets/metalio-ink4-plus/model.json",
+        "modelJsonSha256": "e53b3bf64d7ed23a2ecb43948865aab08cc882821644f5292914f4f3825d4355",
+        "binaryUrl": "./assets/metalio-ink4-plus/geometry.bin",
+        "storedBinarySha256": "50ae04a79f2b0c4d90a84635b67f17fb8175e51d65dafddbf1c9609015012330",
+        "binaryCompression": "none",
+        "decodedBinarySha256": "50ae04a79f2b0c4d90a84635b67f17fb8175e51d65dafddbf1c9609015012330",
+        "evidenceCommit": "0ceea1904fe408e676c757e06a139a4d50a599be",
+        "fullPhysicalAssemblyVerified": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "manufacturer-cad"
+      ],
+      "method": "从本次固定的本地 model.json 和其声明二进制逐字节计算 SHA-256，并对照 0ceea190 修复证据；来源引用说明原始外观依据，不代表厂家发布/认证这些派生文件。",
+      "notes": "仅绑定本次模型文件身份；不修改此前固件/运行验证，也不将局部相交消除当作完整机械装配。"
+    },
+    {
+      "id": "screen-enclosure-preview-round04",
+      "label": "显示面与前组件的当前展示几何",
+      "value": {
+        "displaySizeMm": [
+          58.5274,
+          104.0487
+        ],
+        "displayPositionMm": [
+          0,
+          4.4,
+          3.934999999999999
+        ],
+        "frontBoundsZMm": [
+          -0.8999999761581421,
+          3.930000066757202
+        ],
+        "centerAndFourInsideEdges": [
+          {
+            "xyMm": [
+              0,
+              4.4
+            ],
+            "localCoverFrontMm": 3.884999990463257,
+            "displayOffsetMm": 0.05000000953674233
+          },
+          {
+            "xyMm": [
+              -29.2437,
+              4.4
+            ],
+            "localCoverFrontMm": 3.9000000953674316,
+            "displayOffsetMm": 0.034999904632567524
+          },
+          {
+            "xyMm": [
+              29.2437,
+              4.4
+            ],
+            "localCoverFrontMm": 3.9000000953674316,
+            "displayOffsetMm": 0.034999904632567524
+          },
+          {
+            "xyMm": [
+              0,
+              -47.60435
+            ],
+            "localCoverFrontMm": 3.884999990463257,
+            "displayOffsetMm": 0.05000000953674233
+          },
+          {
+            "xyMm": [
+              0,
+              56.404349999999994
+            ],
+            "localCoverFrontMm": 3.9000000953674316,
+            "displayOffsetMm": 0.034999904632567524
+          }
+        ],
+        "physicalStackVerified": false,
+        "representation": "continuous source glass/cover solid, display optical viewport rendered in front; no measured EPD layer or separate aperture claim",
+        "sourceGeometryPreservedThisFollowup": true,
+        "methodScope": "当前模型中的 AA、前组件局部平面与覆盖量，不是实机层叠尺寸或制造公差"
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "manufacturer-cad"
+      ],
+      "method": "读取 model.json、最终网格及 numeric-checks.json 的中心/四边采样、开口轴线和背托覆盖量。",
+      "notes": "显示有效区、玻璃/盖板、屏幕模组及前光的真实厚度与固定支撑未获证实。"
     }
   ],
   "sources": [
@@ -571,6 +662,45 @@
         "commit": "9e0a18e15345318a4831dab04c37569deb94cf90"
       },
       "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date."
+    },
+    {
+      "id": "plus-hands-on-0667",
+      "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050667-1795409259750331195692.jpg",
+      "resolvedUrl": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050667-1795409259750331195692.jpg",
+      "fetchedAt": "2026-12-01T10:23:26.918737Z",
+      "bytes": 282637,
+      "sha256": "6abaa67654b4dfe4ceacec288ad86a5f5fcb4a0906f6407a5004a483d165a7e5",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "title": "INK4 Plus original bottom photograph",
+      "checkedAt": "2026-12-01",
+      "kind": "product-photo",
+      "archiveName": "plus-hands-on-0667.jpg"
+    },
+    {
+      "id": "plus-hands-on-0659",
+      "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050659-1795409259837277558006.jpg",
+      "resolvedUrl": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050659-1795409259837277558006.jpg",
+      "fetchedAt": "2026-12-01T10:23:28.757233Z",
+      "bytes": 317913,
+      "sha256": "128201a810d3b176c3ef851ff174a13932a21031611278e0f0303cc025dc8713",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "title": "INK4 Plus ejected microSD tray photograph",
+      "checkedAt": "2026-12-01",
+      "kind": "product-photo",
+      "archiveName": "plus-hands-on-0659.jpg"
+    },
+    {
+      "id": "plus-owner-bottom",
+      "url": "https://james.cridland.net/blog/2026/review-metalio-eink-4-plus-mechdiy/",
+      "resolvedUrl": "https://james.cridland.net/blog/2026/review-metalio-eink-4-plus-mechdiy/",
+      "mediaType": "text/html",
+      "status": "linked",
+      "title": "INK4 Plus owner review and tray observation",
+      "checkedAt": "2026-12-01",
+      "kind": "owner-observation",
+      "notes": "此前实际抓取的时间、字节数与哈希保留在模型来源/采集回执中，但未保留可核验原始正文文件。本知识记录按 linked 提供，不虚构 archiveName 或再次抓取。"
     }
   ],
   "assets": [
@@ -597,6 +727,13 @@
       "sourceId": "manufacturer-cad",
       "role": "cad",
       "url": "https://makerworld.com.cn/zh/models/3093684-metalio-e-ink4-plus47ying-cun-mo-shui-ping-yue-du"
+    },
+    {
+      "id": "current-derived-model",
+      "sourceId": "manufacturer-cad",
+      "role": "source-derived-model; hash bound in model-artifact-binding-round04",
+      "url": "https://makerworld.com.cn/zh/models/3093684-metalio-e-ink4-plus47ying-cun-mo-shui-ping-yue-du",
+      "localUrl": "./assets/metalio-ink4-plus/model.json"
     }
   ],
   "unknowns": [
@@ -661,6 +798,26 @@
         "config-2-0-79"
       ],
       "notes": "最新公开源码含 NT26 UART2（TX58/RX59），但未核实每个 Wi-Fi/4G SKU、实物装配与硬件版次；不据代码宏合并为已确认配置。"
+    },
+    {
+      "id": "screen-enclosure-stack",
+      "label": "屏幕模组、玻璃/盖板、前光与外壳的真实层叠和固定",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "manufacturer-cad"
+      ],
+      "notes": "当前 AA/前组件/背托数值是展示几何；缺完整本 SKU 层叠图、装配厚度与固定支撑依据。局部穿插已消除也不证明真实层叠完成。"
+    },
+    {
+      "id": "connector-mechanical-fit",
+      "label": "实际连接器型号、隐藏卡座与插合尺寸",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "manufacturer-cad"
+      ],
+      "notes": "已定位的口沿、法向及承载刚体不能证明具体插座料号、隐藏接点中心/针1、插合深度或完整PCB安装；本轮没有提升电气或固件兼容结论。"
     }
   ],
   "revisions": [],
@@ -669,6 +826,8 @@
     "官方发布渠道已确认，尚未证明实机出厂使用的具体版本；默认官方稳定版。",
     "MakerWorld外观CAD与派生几何遵循CC BY-NC 4.0；代码仓库MIT许可证不覆盖这些CAD。",
     "独立 metalio-ink4-plus 运行器按固定官方源码接线；16 MiB PSRAM 为模拟配置，实物容量未知。已执行官方 2.0.68 和 2.0.79，显示/触控/盖板与侧键、SDMMC 的验收和未模拟外设见 docs/platform/ink4-plus-runtime.md。",
-    "本轮按用户指定的 CloudZao 品牌展示；Metalio、无名科技和原 product ID 保留为旧称与兼容标识。原始来源、CAD 许可、固定固件和既有运行验收身份保持可追溯。"
+    "本轮按用户指定的 CloudZao 品牌展示；Metalio、无名科技和原 product ID 保留为旧称与兼容标识。原始来源、CAD 许可、固定固件和既有运行验收身份保持可追溯。",
+    "0ceea190保留全部原厂STEP导出三角，仅避让UNKNOWN占位板与前组件96.160166 mm³的相交。中框含非封闭曲面，零封闭体相交不能证明整个装配无穿插。AA处显示面实际高于局部前表面约0.035–0.050 mm，不能用整个前组件maxZ推导+0.005 mm真实层叠。",
+    "当前模型哈希、二进制哈希及屏幕/外壳限制已同步；此前来源、事实、硬件修订和运行验收身份保留。此次知识同步未复跑浏览器或固件，也不新增实机验证。"
   ]
 }

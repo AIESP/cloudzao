@@ -354,7 +354,7 @@
     {
       "id": "pcb-main",
       "kind": "pcb-placeholder",
-      "basis": "unknown",
+      "basis": "conservative UNKNOWN envelope excludes measured occupied manufacturer CAD at this layer; not an actual PCB outline",
       "sourceIds": [
         "manufacturer-cad"
       ],
@@ -368,9 +368,137 @@
           0,
           0,
           0
-        ]
+        ],
+        "shape": "polygon",
+        "outlineMm": [
+          [
+            27.83286216855049,
+            -26.758700561523437
+          ],
+          [
+            27.83286216855049,
+            -30.87352066040039
+          ],
+          [
+            24.520176696777344,
+            -30.87352066040039
+          ],
+          [
+            24.520176696777344,
+            -34.28647918701172
+          ],
+          [
+            27.83286216855049,
+            -34.28647918701172
+          ],
+          [
+            27.83286216855049,
+            -46.4929416179657
+          ],
+          [
+            -11.324182319641114,
+            -46.4929416179657
+          ],
+          [
+            -11.324182319641114,
+            -23.103403854370118
+          ],
+          [
+            -26.424184036254882,
+            -23.103403854370118
+          ],
+          [
+            -26.424184036254882,
+            -46.4929416179657
+          ],
+          [
+            -27.83286216855049,
+            -46.4929416179657
+          ],
+          [
+            -27.83286216855049,
+            -16.364033889770507
+          ],
+          [
+            -23.817581939697266,
+            -16.364033889770507
+          ],
+          [
+            -23.817581939697266,
+            -12.551080513000489
+          ],
+          [
+            -27.83286216855049,
+            -12.551080513000489
+          ],
+          [
+            -27.83286216855049,
+            46.4929416179657
+          ],
+          [
+            27.83286216855049,
+            46.4929416179657
+          ],
+          [
+            27.83286216855049,
+            43.88274307250977
+          ],
+          [
+            22.55,
+            43.88274307250977
+          ],
+          [
+            22.55,
+            36.00000076293945
+          ],
+          [
+            27.83286216855049,
+            36.00000076293945
+          ],
+          [
+            27.83286216855049,
+            -23.34574966430664
+          ],
+          [
+            24.520176696777344,
+            -23.34574966430664
+          ],
+          [
+            24.520176696777344,
+            -26.758700561523437
+          ]
+        ],
+        "holesMm": [
+          [
+            [
+              14.799999046325684,
+              36.011315155029294
+            ],
+            [
+              16.45,
+              36.011315155029294
+            ],
+            [
+              16.45,
+              45.24999923706055
+            ],
+            [
+              14.799999046325684,
+              45.24999923706055
+            ]
+          ]
+        ],
+        "labelSizeMm": [
+          30,
+          7
+        ],
+        "labelOffsetMm": [
+          0,
+          0
+        ],
+        "labelSide": "both"
       },
-      "notes": "External CAD is not PCB layout; conservative blank UNKNOWN placeholder."
+      "notes": "Preserves UNKNOWN on both sides. Cutouts exclude the measured intersections plus 0.2 mm chosen visualization clearance. This is a fitted placeholder, not evidence for real board edge, mounting, traces or thickness."
     },
     {
       "id": "cover-print",
@@ -500,6 +628,12 @@
       "generator": "tools/repair-cloudzao-round2-20261201.py",
       "baseModelSha256": "08dde6452eec72f23815b5b05ea7e79caa344ed4f9476a24fc00a63d38d070a1",
       "status": "source-based exterior repair; full calibration incomplete"
+    },
+    "followup": {
+      "generator": "tools/repair-cloudzao-followup-20261202.py",
+      "baseModelSha256": "260d9dfd873aa27fb051f9a752fbf2655027132ac86e6e7e9173a2396ef1d658",
+      "sourceGeometryUnchanged": true,
+      "basis": "quantified intersection of UNKNOWN placeholder with preserved manufacturer solids"
     }
   },
   "limitations": [

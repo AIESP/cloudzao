@@ -120,12 +120,12 @@
     },
     {
       "path": "web/platform/assets/cloudzao-claw4/geometry.bin.gz",
-      "sha256": "6ad80e56c99d7baf245b609d96f0e2869fc913a31b99789f23f53250b24f1a3f",
-      "bytes": 25833,
+      "sha256": "2f665fa33a446b30399fddff1d112931edb9de9c2df8adbfc913c9271c797d4c",
+      "bytes": 52568,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
-        "path": "objects/6a/6ad80e56c99d7baf245b609d96f0e2869fc913a31b99789f23f53250b24f1a3f.bin.gz"
+        "path": "objects/2f/2f665fa33a446b30399fddff1d112931edb9de9c2df8adbfc913c9271c797d4c.bin.gz"
       },
       "migrationSource": {
         "sha256": "192f05ff2b52ec5d9e27a9a9c48700a50604e5659f567639a6b3fbc2538fc0b9",
@@ -138,13 +138,19 @@
           "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
           "payloadSha256": "6ad80e56c99d7baf245b609d96f0e2869fc913a31b99789f23f53250b24f1a3f",
           "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
     {
       "path": "web/platform/assets/cloudzao-claw4/model.json",
-      "sha256": "c43c61468486d051d5bfddd38140fb753df22cfc061e7142f114d93972e3aba2",
-      "bytes": 31031,
+      "sha256": "11d7632ec9a5f4c5fa0444d67f69e6e08df2f7c3c026368a1c88c91966cbca8c",
+      "bytes": 47780,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
@@ -161,6 +167,12 @@
           "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
           "payloadSha256": "c43c61468486d051d5bfddd38140fb753df22cfc061e7142f114d93972e3aba2",
           "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -266,8 +278,8 @@
     },
     {
       "path": "web/platform/assets/metalio-ink4-plus/model.json",
-      "sha256": "a4c6e7eebaf838f1fe652ab051663c38708316b1169624c72377981781a903f6",
-      "bytes": 16623,
+      "sha256": "e53b3bf64d7ed23a2ecb43948865aab08cc882821644f5292914f4f3825d4355",
+      "bytes": 18208,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
@@ -284,6 +296,12 @@
           "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
           "payloadSha256": "a4c6e7eebaf838f1fe652ab051663c38708316b1169624c72377981781a903f6",
           "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -339,8 +357,8 @@
     },
     {
       "path": "web/platform/assets/metalio-ink4/model.json",
-      "sha256": "260d9dfd873aa27fb051f9a752fbf2655027132ac86e6e7e9173a2396ef1d658",
-      "bytes": 15318,
+      "sha256": "02c13ded8e10e351d861eb9e002d848f3d2327bfd79bbf4c46b7718a3947fbe1",
+      "bytes": 18595,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
@@ -357,6 +375,12 @@
           "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
           "payloadSha256": "260d9dfd873aa27fb051f9a752fbf2655027132ac86e6e7e9173a2396ef1d658",
           "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -372,43 +396,100 @@
     },
     {
       "path": "web/platform/knowledge/cloudzao-claw-154.json",
-      "sha256": "57bf32be1dbddd95f55107c3cecc87a46b0eda99ef1b362f4ca603cb4bea6b63",
-      "bytes": 24874,
+      "sha256": "784e08320a3ea06437bf595179b3d201f42c915777611898d99a52fa92387593",
+      "bytes": 34053,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
         "path": "knowledge/cloudzao-claw-154.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "57bf32be1dbddd95f55107c3cecc87a46b0eda99ef1b362f4ca603cb4bea6b63",
+        "bytes": 24874,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "round04-historical-note-home-label-normalization",
+          "scope": "Normalize only personal home label in existing collection note; all source receipts, facts, runtime fields and timestamps unchanged",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/privacy-after.json"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/cloudzao-claw4.json",
-      "sha256": "9609782cc736ee32772b925893ebfe57ee567ab0c0d1388c0fb60b984b81b8f9",
-      "bytes": 20591,
+      "sha256": "82c8c54c5e1bf243a965a63adcb8978dba07bb6f1a45bdf72a80e15088dae9ed",
+      "bytes": 27222,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
         "path": "knowledge/cloudzao-claw4.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "9609782cc736ee32772b925893ebfe57ee567ab0c0d1388c0fb60b984b81b8f9",
+        "bytes": 20591,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/metalio-ink4-plus.json",
-      "sha256": "cee424813399d18d065c78fbaa47db2dca4d0bc7c624655bf1921ef02adf11dc",
-      "bytes": 23113,
+      "sha256": "4497a45e5386caa7083ec79dd597755388a73cb2426c6af836e5452224b28a11",
+      "bytes": 30252,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
         "path": "knowledge/metalio-ink4-plus.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "cee424813399d18d065c78fbaa47db2dca4d0bc7c624655bf1921ef02adf11dc",
+        "bytes": 23113,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/metalio-ink4.json",
-      "sha256": "6ba6860071fc28ebed8bda5314f48197db3e3dc14fa2fa0b3573aa8a3f362d4a",
-      "bytes": 19572,
+      "sha256": "f5ffe717791b8450b0bb466127e77f2dff2065fb40438f7570112f385e0f26cf",
+      "bytes": 25228,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
         "path": "knowledge/metalio-ink4.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "6ba6860071fc28ebed8bda5314f48197db3e3dc14fa2fa0b3573aa8a3f362d4a",
+        "bytes": 19572,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     }
   ],
   "dependencies": [],
