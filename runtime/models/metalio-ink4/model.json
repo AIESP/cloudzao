@@ -163,7 +163,15 @@
           -50.803404569625854,
           1.0977930948138237
         ]
-      ]
+      ],
+      "semanticIdentity": {
+        "kind": "removable-card-tray",
+        "sourceIds": [
+          "manufacturer-cad",
+          "ink4-owner-bottom"
+        ],
+        "notes": "Existing manufacturer outer tray. Plus photo shows the actual microSD card on the ejected tray; ordinary INK4 identification uses its own owner report and its own CAD, never the Plus mesh."
+      }
     }
   ],
   "sourceTransform": {
@@ -220,8 +228,17 @@
       "positionMm": [
         0,
         4.4,
-        3.4849998018145563
-      ]
+        3.454999801814556
+      ],
+      "assemblyEvidence": {
+        "sourceIds": [
+          "burner-photo"
+        ],
+        "basis": "retained source front plane and reconstructed/CAD cover; offset is rendering tolerance, not measured glass thickness",
+        "coverFrontZMm": 3.449999801814556,
+        "framebufferOffsetMm": 0.004999999999999893,
+        "physicalStackVerified": false
+      }
     },
     "buttons": [
       {
@@ -278,6 +295,59 @@
         ],
         "notes": "Cover mark geometry from retained manufacturer photo; control coordinates from fixed config.h, not GPIO."
       }
+    ],
+    "inspectionGroups": [
+      {
+        "id": "front-cover",
+        "parts": [
+          "front-cover",
+          "cover-print",
+          "live-display",
+          "cover-key:home",
+          "cover-key:next",
+          "cover-key:previous"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          24
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Inspection arrangement, not a verified physical assembly; preserves original CAD coordinates at zero."
+      },
+      {
+        "id": "rear-cover",
+        "parts": [
+          "back-cover"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -20
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Manufacturer back closure separated for inspection; original assembly is restored exactly."
+      },
+      {
+        "id": "unknown-pcb",
+        "parts": [
+          "pcb-main",
+          "usb-c"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          12
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Nominal USB visualization follows the UNKNOWN board; actual PCB mount and layout remain unverified."
+      }
     ]
   },
   "derivedParts": [
@@ -322,6 +392,32 @@
         ]
       },
       "notes": "Transparent vector print from the three visible cover marks; no cover material or firmware UI baked into texture."
+    },
+    {
+      "id": "usb-c",
+      "kind": "connector-visual",
+      "connectorType": "USB-C",
+      "allowConnections": false,
+      "housingVariant": "recessed",
+      "basis": "manufacturer CAD bottom-center aperture + official USB documentation; nominal connector visualization, exact SKU and mount unknown",
+      "sourceIds": [
+        "manufacturer-cad",
+        "burner-photo"
+      ],
+      "geometry": {
+        "centerMm": [
+          0,
+          -53.5129416179657,
+          0
+        ],
+        "rotation": [
+          1.5707963267948966,
+          0,
+          0
+        ],
+        "depthMm": 3
+      },
+      "notes": "New visual socket uses the existing CAD opening; it does not establish mating tolerance, pin order or electrical support."
     }
   ],
   "referencePhotos": [
@@ -385,8 +481,26 @@
         "sha256": "b9f39effc7ad46533e4faadac754dbbea77b4e4afc7ba8f516003c9f94f63e08",
         "archiveName": "ink4-front-back.png",
         "mediaType": "image/png"
+      },
+      {
+        "id": "ink4-owner-bottom",
+        "url": "https://www.sina.cn/news/detail/5365276560590413.html",
+        "resolvedUrl": "https://www.sina.cn/news/detail/5365276560590413.html",
+        "fetchedAt": "2026-12-01T10:25:11.652521+00:00",
+        "bytes": 45162,
+        "sha256": "195fbe4c60e2ead963f135deef64557daf9b652d2180a37836a262e0335ecfcd",
+        "mediaType": "text/html",
+        "status": "fetched",
+        "title": "INK4 owner observation of bottom TF tray",
+        "checkedAt": "2026-12-01",
+        "kind": "owner-observation"
       }
-    ]
+    ],
+    "postprocess": {
+      "generator": "tools/repair-cloudzao-round2-20261201.py",
+      "baseModelSha256": "08dde6452eec72f23815b5b05ea7e79caa344ed4f9476a24fc00a63d38d070a1",
+      "status": "source-based exterior repair; full calibration incomplete"
+    }
   },
   "limitations": [
     "厂家 STL 的全部原始三角形与组件装配保留；STL 无显式单位，按与标称屏幕及产品图相符的毫米解释。",
@@ -402,5 +516,34 @@
     "NOTICE.md": "9b1114f08587845babd34d3fe01463422a81056aa11476a334c7f06a17b1bee9",
     "geometry.bin": "5cf0143016ab987794ac29fcf582860b7288f61f3569fc4cd1233ed25213a626",
     "cover-marks.svg": "93dd03273fbe8f60156fa84e33dc54223db93d8a9fb9c07b8eb63d540abc8190"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "microsd",
+      "type": "microSD",
+      "parentPart": "cad-detail-7",
+      "positionMm": [
+        -17.80416938662529,
+        -53.46959902763367,
+        0.09779297560453415
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "allowConnections": false,
+      "sourceIds": [
+        "manufacturer-cad",
+        "ink4-owner-bottom"
+      ],
+      "basis": "manufacturer CAD mouth + independent exact-product hands-on evidence",
+      "notes": "Accessible after ejecting bottom tray; this marks physical tray entrance, not hidden microSD contact center/pin1. Actual internal carrier/mating depth unverified."
+    }
+  ]
 }

@@ -20,16 +20,27 @@
       "positionMm": [
         0,
         0,
-        5.415
+        5.390000095367432
       ],
-      "notes": "Nominal 3.95-inch square; no DSI framebuffer exists in this preview."
+      "notes": "Nominal 3.95-inch square; no DSI framebuffer exists in this preview.",
+      "assemblyEvidence": {
+        "sourceIds": [
+          "claw4-photo-oblique",
+          "claw4-photo-front-back"
+        ],
+        "basis": "retained source front plane and reconstructed/CAD cover; offset is rendering tolerance, not measured glass thickness",
+        "coverFrontZMm": 5.400000095367432,
+        "framebufferOffsetMm": -0.009999999999999787,
+        "physicalStackVerified": false
+      }
     },
     "inspectionGroups": [
       {
         "id": "front",
         "parts": [
           "front-cover",
-          "live-display"
+          "live-display",
+          "display-backing"
         ],
         "offsetMm": [
           0,
@@ -59,6 +70,26 @@
           "claw4-photo-front-back"
         ],
         "notes": "Rear cover and visible camera approximate group, translated together for inspection; internal fasteners unknown."
+      },
+      {
+        "id": "unknown-pcb",
+        "parts": [
+          "pcb-main",
+          "usb-port-rim",
+          "usb-cavity-floor",
+          "usb-contact-tongue",
+          "expansion-cavity-back"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          16
+        ],
+        "sourceIds": [
+          "claw4-photo-oblique",
+          "claw4-photo-front-back"
+        ],
+        "notes": "Viewer group keeps USB reconstruction and UNKNOWN board rigidly related; actual mounting requires board CAD or teardown evidence."
       }
     ]
   },
@@ -115,6 +146,92 @@
         ]
       },
       "notes": "White printed logo alpha extracted from retained official illustration; only print is retained, never glass reflections or screen pixels."
+    },
+    {
+      "id": "display-backing",
+      "kind": "box",
+      "basis": "rendering assembly estimate; independently constrained by retained photo aperture and nominal active window",
+      "sourceIds": [
+        "claw4-photo-oblique",
+        "claw4-photo-front-back"
+      ],
+      "color": "#111719",
+      "geometry": {
+        "sizeMm": [
+          71.34402335644631,
+          71.34402335644631,
+          0.1
+        ],
+        "centerMm": [
+          0,
+          0,
+          5.335000095367432
+        ]
+      },
+      "notes": "Four edges underlap the cover by 0.2 mm. Backing top is 0.005 mm below live framebuffer; not a measured panel/glass thickness."
+    },
+    {
+      "id": "sim-tf-tray-seam",
+      "kind": "box",
+      "color": "#646d71",
+      "basis": "official manual image; depth and sizes estimated, no pin count invented",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "geometry": {
+        "sizeMm": [
+          18,
+          0.08,
+          2.35
+        ],
+        "centerMm": [
+          -25.7,
+          -40.015,
+          3.1
+        ]
+      }
+    },
+    {
+      "id": "sim-tf-tray-face",
+      "kind": "box",
+      "color": "#c8ccce",
+      "basis": "official manual image; depth and sizes estimated, no pin count invented",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "geometry": {
+        "sizeMm": [
+          17.65,
+          0.1,
+          2.0
+        ],
+        "centerMm": [
+          -25.7,
+          -40.035,
+          3.1
+        ]
+      }
+    },
+    {
+      "id": "expansion-cavity-back",
+      "kind": "box",
+      "color": "#14191a",
+      "basis": "official manual image; depth and sizes estimated, no pin count invented",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "geometry": {
+        "sizeMm": [
+          0.18,
+          9,
+          3.2
+        ],
+        "centerMm": [
+          -38.39,
+          5.8,
+          0
+        ]
+      }
     }
   ],
   "referencePhotos": [
@@ -262,6 +379,18 @@
           "commit": "ca3aa3fa027ff7dad2adf0c2d03c4f24aa838950",
           "path": "images/product2.jpg"
         }
+      },
+      {
+        "id": "claw4-manual-01-20261201",
+        "url": "https://metalio.cloudzao.com/docs/manual/image1.png",
+        "resolvedUrl": "https://metalio.cloudzao.com/docs/manual/image1.png",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T08:21:41.150633+00:00",
+        "sha256": "6c94e9739b7ad6582bf13c1e61d66bda339f35699950c6e837e703a2cd4f56ee",
+        "bytes": 54718,
+        "mediaType": "image/png",
+        "archiveName": "claw4-manual-01.png",
+        "kind": "manufacturer-product-illustration"
       }
     ],
     "generator": "tools/build-cloudzao-claw4-model.py",
@@ -371,20 +500,18 @@
       ]
     },
     {
-      "name": "shell-left",
+      "name": "shell-left-lower",
       "role": "shell",
       "color": "#c8ccce",
-      "basis": "image-measurement",
+      "basis": "official manual confirms left-side expansion recess; its 9x3.2 mm aperture and position are image estimates",
       "sourceIds": [
-        "claw4-photo-oblique",
-        "claw4-photo-front-back"
+        "claw4-manual-01-20261201"
       ],
       "material": {
         "roughness": 0.36,
         "metalness": 0.65
       },
-      "byteOffset": 12672,
-      "vertexCount": 528,
+      "vertexCount": 36,
       "boundsMm": [
         [
           -40.0,
@@ -393,10 +520,92 @@
         ],
         [
           -38.5,
+          1.2999999999999972,
+          5.0
+        ]
+      ],
+      "byteOffset": 12672
+    },
+    {
+      "name": "shell-left-upper",
+      "role": "shell",
+      "color": "#c8ccce",
+      "basis": "official manual confirms left-side expansion recess; its 9x3.2 mm aperture and position are image estimates",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "material": {
+        "roughness": 0.36,
+        "metalness": 0.65
+      },
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -40.0,
+          10.299999999999999,
+          -5.0
+        ],
+        [
+          -38.5,
           38.5,
           5.0
         ]
-      ]
+      ],
+      "byteOffset": 13536
+    },
+    {
+      "name": "shell-left-front-lip",
+      "role": "shell",
+      "color": "#c8ccce",
+      "basis": "official manual confirms left-side expansion recess; its 9x3.2 mm aperture and position are image estimates",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "material": {
+        "roughness": 0.36,
+        "metalness": 0.65
+      },
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -40.0,
+          1.2999999999999998,
+          1.5999999999999999
+        ],
+        [
+          -38.5,
+          10.3,
+          5.0
+        ]
+      ],
+      "byteOffset": 14400
+    },
+    {
+      "name": "shell-left-rear-lip",
+      "role": "shell",
+      "color": "#c8ccce",
+      "basis": "official manual confirms left-side expansion recess; its 9x3.2 mm aperture and position are image estimates",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "material": {
+        "roughness": 0.36,
+        "metalness": 0.65
+      },
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -40.0,
+          1.2999999999999998,
+          -5.0
+        ],
+        [
+          -38.5,
+          10.3,
+          -1.5999999999999999
+        ]
+      ],
+      "byteOffset": 15264
     },
     {
       "name": "shell-right",
@@ -411,7 +620,7 @@
         "roughness": 0.36,
         "metalness": 0.65
       },
-      "byteOffset": 25344,
+      "byteOffset": 16128,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -439,7 +648,7 @@
         "roughness": 0.36,
         "metalness": 0.65
       },
-      "byteOffset": 38016,
+      "byteOffset": 28800,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -467,7 +676,7 @@
         "roughness": 0.36,
         "metalness": 0.65
       },
-      "byteOffset": 50688,
+      "byteOffset": 41472,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -495,7 +704,7 @@
         "roughness": 0.36,
         "metalness": 0.65
       },
-      "byteOffset": 63360,
+      "byteOffset": 54144,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -523,7 +732,7 @@
         "roughness": 0.36,
         "metalness": 0.65
       },
-      "byteOffset": 76032,
+      "byteOffset": 66816,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -551,7 +760,7 @@
         "roughness": 0.24,
         "metalness": 0.12
       },
-      "byteOffset": 88704,
+      "byteOffset": 79488,
       "vertexCount": 1056,
       "boundsMm": [
         [
@@ -579,7 +788,7 @@
         "roughness": 0.22,
         "metalness": 0.12
       },
-      "byteOffset": 114048,
+      "byteOffset": 104832,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -607,7 +816,7 @@
         "roughness": 0.32,
         "metalness": 0.65
       },
-      "byteOffset": 126720,
+      "byteOffset": 117504,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -635,7 +844,7 @@
         "roughness": 0.31,
         "metalness": 0.7
       },
-      "byteOffset": 139392,
+      "byteOffset": 130176,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -663,7 +872,7 @@
         "roughness": 0.24,
         "metalness": 0.25
       },
-      "byteOffset": 152064,
+      "byteOffset": 142848,
       "vertexCount": 768,
       "boundsMm": [
         [
@@ -691,7 +900,7 @@
         "roughness": 0.09,
         "metalness": 0.35
       },
-      "byteOffset": 170496,
+      "byteOffset": 161280,
       "vertexCount": 768,
       "boundsMm": [
         [
@@ -720,7 +929,7 @@
         "metalness": 0.75
       },
       "notes": "Recess and dimensions estimated from the oblique illustration; exact connector SKU unknown; no cable anchor.",
-      "byteOffset": 188928,
+      "byteOffset": 179712,
       "vertexCount": 1056,
       "boundsMm": [
         [
@@ -744,7 +953,7 @@
         "claw4-photo-oblique",
         "claw4-photo-front-back"
       ],
-      "byteOffset": 214272,
+      "byteOffset": 205056,
       "vertexCount": 48,
       "boundsMm": [
         [
@@ -768,7 +977,7 @@
         "claw4-photo-oblique",
         "claw4-photo-front-back"
       ],
-      "byteOffset": 215424,
+      "byteOffset": 206208,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -793,7 +1002,7 @@
         "claw4-photo-front-back"
       ],
       "notes": "Only the visible grille region is represented; exact hole count and acoustics are unknown.",
-      "byteOffset": 228096,
+      "byteOffset": 218880,
       "vertexCount": 528,
       "boundsMm": [
         [
@@ -810,7 +1019,7 @@
     }
   ],
   "artifacts": {
-    "geometry.bin.gz": "192f05ff2b52ec5d9e27a9a9c48700a50604e5659f567639a6b3fbc2538fc0b9",
+    "geometry.bin.gz": "6ad80e56c99d7baf245b609d96f0e2869fc913a31b99789f23f53250b24f1a3f",
     "source-readme.md": "28749a972565ac89eda9dadc23397d8d6b993ae2c99630980ad8010bef5aa45d",
     "source-config.h": "882c332346ebda82345c5825abf8e24258de2586eff770dca76bbec4ff1cdbdc",
     "source-board.cc": "583fee2f4f5a10eae9f10a3ff51ef4bfa45fb1b229dda6f3b50892188e8e06bf",
@@ -819,7 +1028,115 @@
     "reference-oblique.jpg": "1376b481ee0ac9ab455f7734836182f25969e650d37ac2d5716b340855fe00c4",
     "reference-front-back.jpg": "5c7833f5341f4564daa22a9f90359f5c09f78f6ac8eec7aa2523a620d5400ba4",
     "rear-logo.png": "9b03bfdd5c5029bf232bdbdf92d47bb05637d9d6d5cbe551fc0db16548cb681c",
-    "NOTICE.md": "07832e2b61742854db0e767de9b5026f682f089c85b518ead04811bc17fe2719"
+    "NOTICE.md": "07832e2b61742854db0e767de9b5026f682f089c85b518ead04811bc17fe2719",
+    "claw4-manual-01.png": "6c94e9739b7ad6582bf13c1e61d66bda339f35699950c6e837e703a2cd4f56ee"
   },
-  "binaryCompression": "gzip"
+  "binaryCompression": "gzip",
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-port-rim",
+      "positionMm": [
+        0,
+        -40.1,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "claw4-photo-oblique",
+        "claw4-photo-front-back"
+      ],
+      "allowConnections": false,
+      "basis": "photo-estimate; existing reconstructed USB rim mouth",
+      "notes": "Anchor follows the existing geometry. Exact receptacle/mating depth and pin order remain unverified; no cable permission."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "sim-tf-tray-face",
+      "positionMm": [
+        0,
+        -0.05,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "allowConnections": false,
+      "basis": "image estimate; source identifies physical access",
+      "notes": "Shared SIM+TF tray entrance; individual inner slot centers, contacts and mating remain unknown."
+    },
+    {
+      "id": "external-sim",
+      "type": "SIM",
+      "parentPart": "sim-tf-tray-face",
+      "positionMm": [
+        0,
+        -0.05,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "allowConnections": false,
+      "basis": "image estimate; source identifies physical access",
+      "notes": "Shared SIM+TF tray entrance; individual inner slot centers, contacts and mating remain unknown."
+    },
+    {
+      "id": "expansion",
+      "type": "expansion",
+      "parentPart": "expansion-cavity-back",
+      "positionMm": [
+        -1.62,
+        0,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "allowConnections": false,
+      "basis": "image estimate; source identifies physical access",
+      "notes": "Official diagram identifies expansion interface. Pitch, pin count, pin1 and electrical assignment unknown."
+    }
+  ]
 }

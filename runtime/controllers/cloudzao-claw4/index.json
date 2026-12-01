@@ -134,6 +134,20 @@
       },
       "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date.",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "claw4-manual-01-20261201",
+      "url": "https://metalio.cloudzao.com/docs/manual/image1.png",
+      "resolvedUrl": "https://metalio.cloudzao.com/docs/manual/image1.png",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T08:21:41.150633+00:00",
+      "sha256": "6c94e9739b7ad6582bf13c1e61d66bda339f35699950c6e837e703a2cd4f56ee",
+      "bytes": 54718,
+      "mediaType": "image/png",
+      "archiveName": "claw4-manual-01.png",
+      "kind": "manufacturer-product-illustration",
+      "title": "claw4 manual 01 20261201",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

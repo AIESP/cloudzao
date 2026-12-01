@@ -76,6 +76,47 @@
       },
       "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date.",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "plus-hands-on-0667",
+      "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050667-1795409259750331195692.jpg",
+      "resolvedUrl": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050667-1795409259750331195692.jpg",
+      "fetchedAt": "2026-12-01T10:23:26.918737+00:00",
+      "bytes": 282637,
+      "sha256": "6abaa67654b4dfe4ceacec288ad86a5f5fcb4a0906f6407a5004a483d165a7e5",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "title": "INK4 Plus original bottom photograph",
+      "checkedAt": "2026-12-01",
+      "kind": "product-photo",
+      "archiveName": "plus-hands-on-0667.jpg"
+    },
+    {
+      "id": "plus-hands-on-0659",
+      "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050659-1795409259837277558006.jpg",
+      "resolvedUrl": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050659-1795409259837277558006.jpg",
+      "fetchedAt": "2026-12-01T10:23:28.757233+00:00",
+      "bytes": 317913,
+      "sha256": "128201a810d3b176c3ef851ff174a13932a21031611278e0f0303cc025dc8713",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "title": "INK4 Plus ejected microSD tray photograph",
+      "checkedAt": "2026-12-01",
+      "kind": "product-photo",
+      "archiveName": "plus-hands-on-0659.jpg"
+    },
+    {
+      "id": "plus-owner-bottom",
+      "url": "https://james.cridland.net/blog/2026/review-metalio-eink-4-plus-mechdiy/",
+      "resolvedUrl": "https://james.cridland.net/blog/2026/review-metalio-eink-4-plus-mechdiy/",
+      "fetchedAt": "2026-12-01T10:25:13.169082+00:00",
+      "bytes": 10292,
+      "sha256": "9f8eab063bb9f065295faf84382e39fe9dcc51387e84e728852367ad6eb409a7",
+      "mediaType": "text/html",
+      "status": "fetched",
+      "title": "INK4 Plus owner review and tray observation",
+      "checkedAt": "2026-12-01",
+      "kind": "owner-observation"
     }
   ],
   "model": {

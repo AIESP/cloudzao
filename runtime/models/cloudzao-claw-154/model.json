@@ -8,17 +8,17 @@
     {
       "name": "shell-wall",
       "byteOffset": 0,
-      "vertexCount": 900,
+      "vertexCount": 7320,
       "boundsMm": [
         [
-          -17.85,
-          -21.4,
-          -3.65
+          -17.850000381469727,
+          -21.399999618530273,
+          -10.399999618530273
         ],
         [
-          17.85,
-          21.4,
-          3.8
+          17.850000381469727,
+          21.399999618530273,
+          10.550000190734863
         ]
       ],
       "role": "shell",
@@ -27,25 +27,26 @@
         "metalness": 0.65,
         "roughness": 0.4
       },
-      "basis": "single-photo exterior approximation; thickness unknown",
+      "basis": "photo-reconstructed exterior, depth 22 +/- 3 mm; ten speaker holes, unlabeled side pinhole and two top apertures",
       "sourceIds": [
-        "claw154-product-photo"
+        "claw154-left-top-20261201",
+        "claw154-official-product-image-20261201"
       ]
     },
     {
       "name": "shell-back",
-      "byteOffset": 21600,
+      "byteOffset": 175680,
       "vertexCount": 432,
       "boundsMm": [
         [
-          -17.85,
-          -21.4,
-          -4.25
+          -17.850000381469727,
+          -21.399999618530273,
+          -11.0
         ],
         [
-          17.85,
-          21.4,
-          -3.6500000000000004
+          17.850000381469727,
+          21.399999618530273,
+          -10.399999618530273
         ]
       ],
       "role": "shell",
@@ -61,18 +62,18 @@
     },
     {
       "name": "front-glass-frame",
-      "byteOffset": 31968,
+      "byteOffset": 186048,
       "vertexCount": 864,
       "boundsMm": [
         [
-          -17.6,
-          -21.15,
-          3.8
+          -17.600000381469727,
+          -21.149999618530273,
+          10.550000190734863
         ],
         [
-          17.6,
-          21.15,
-          4.08
+          17.600000381469727,
+          21.149999618530273,
+          10.829999923706055
         ]
       ],
       "role": "component",
@@ -85,67 +86,19 @@
       "sourceIds": [
         "claw154-product-photo"
       ]
-    },
-    {
-      "name": "debug-boot",
-      "byteOffset": 52704,
-      "vertexCount": 432,
-      "boundsMm": [
-        [
-          -14.5,
-          -33.5,
-          -0.6
-        ],
-        [
-          -1.4999999999999996,
-          -28.5,
-          0.6
-        ]
-      ],
-      "role": "component",
-      "color": "#315a67",
-      "controlId": "boot",
-      "basis": "separate debug input; physical button location unknown",
-      "sourceIds": [
-        "claw154-config"
-      ]
-    },
-    {
-      "name": "debug-power",
-      "byteOffset": 63072,
-      "vertexCount": 432,
-      "boundsMm": [
-        [
-          1.4999999999999996,
-          -33.5,
-          -0.6
-        ],
-        [
-          14.5,
-          -28.5,
-          0.6
-        ]
-      ],
-      "role": "component",
-      "color": "#315a67",
-      "controlId": "power",
-      "basis": "separate debug input; physical button location unknown",
-      "sourceIds": [
-        "claw154-config"
-      ]
     }
   ],
   "dimensions": {
     "width": 35.7,
     "height": 42.8,
-    "depth": 8.5,
-    "basis": "photo-derived front-plane envelope; 8.5 mm depth is uncalibrated display spacing"
+    "depth": 22,
+    "basis": "35.7 x 42.8 mm front envelope from nominal-screen photo scale; 22 +/- 3 mm depth from independent left/top near-orthographic estimate, not manufacturer CAD"
   },
   "presentation": {
     "bodySizeMm": [
       35.7,
-      68,
-      8.5
+      42.8,
+      22
     ],
     "screen": {
       "sizeMm": [
@@ -155,8 +108,17 @@
       "positionMm": [
         0,
         3.5,
-        4.12
-      ]
+        10.82
+      ],
+      "assemblyEvidence": {
+        "sourceIds": [
+          "claw154-product-photo"
+        ],
+        "basis": "retained source front plane and reconstructed/CAD cover; offset is rendering tolerance, not measured glass thickness",
+        "coverFrontZMm": 10.83,
+        "framebufferOffsetMm": -0.009999999999999787,
+        "physicalStackVerified": false
+      }
     },
     "buttons": [
       {
@@ -169,7 +131,7 @@
         "positionMm": [
           -8.3,
           -15.7,
-          4.12
+          10.870000000000001
         ]
       },
       {
@@ -182,7 +144,7 @@
         "positionMm": [
           0,
           -15.7,
-          4.12
+          10.870000000000001
         ]
       },
       {
@@ -195,7 +157,7 @@
         "positionMm": [
           8.3,
           -15.7,
-          4.12
+          10.870000000000001
         ]
       }
     ],
@@ -208,7 +170,8 @@
           "live-display",
           "cover-key:previous",
           "cover-key:home",
-          "cover-key:next"
+          "cover-key:next",
+          "display-backing"
         ],
         "offsetMm": [
           0,
@@ -238,7 +201,8 @@
       {
         "id": "unknown-pcb",
         "parts": [
-          "pcb-main"
+          "pcb-main",
+          "usb-c"
         ],
         "offsetMm": [
           0,
@@ -249,6 +213,14 @@
           "claw154-product-photo"
         ],
         "notes": "UNKNOWN placeholder, not a recovered PCB layout or verified assembly."
+      }
+    ],
+    "unlocatedControls": [
+      {
+        "id": "boot",
+        "pin": 0,
+        "status": "physical access and carrier unknown",
+        "notes": "Exact board config declares GPIO0; board implementation has no boot button object/handler. Official manual calls the dialogue/network action Boot, and upstream documentation identifies the middle touch region. This does not establish GPIO0 physical placement. No hole is relabeled as BOOT."
       }
     ]
   },
@@ -295,7 +267,7 @@
         "centerMm": [
           0,
           0,
-          4.1
+          10.85
         ]
       }
     },
@@ -318,77 +290,143 @@
           1.5707963267948966,
           0,
           0
-        ]
-      }
-    },
-    {
-      "id": "debug-label-boot",
-      "kind": "printed-marking",
-      "basis": "debug layout",
-      "sourceIds": [
-        "claw154-config"
-      ],
-      "lines": [
-        "BOOT"
-      ],
-      "color": "#eef7f4",
-      "geometry": {
-        "sizeMm": [
-          11,
-          3
         ],
-        "centerMm": [
-          -8,
-          -31,
-          0.62
-        ]
-      }
+        "depthMm": 3.2
+      },
+      "housingVariant": "recessed"
     },
     {
-      "id": "debug-label-power",
-      "kind": "printed-marking",
-      "basis": "debug layout",
+      "id": "display-backing",
+      "kind": "box",
+      "basis": "rendering assembly estimate; independently constrained by retained photo aperture and nominal active window",
       "sourceIds": [
-        "claw154-config"
+        "claw154-product-photo"
       ],
-      "lines": [
-        "PWR"
-      ],
-      "color": "#eef7f4",
+      "color": "#111719",
       "geometry": {
         "sizeMm": [
-          11,
-          3
-        ],
-        "centerMm": [
-          8,
-          -31,
-          0.62
-        ]
-      }
-    },
-    {
-      "id": "debug-input-label",
-      "kind": "printed-marking",
-      "basis": "debug layout",
-      "sourceIds": [
-        "claw154-config"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#436471",
-      "geometry": {
-        "sizeMm": [
-          30,
-          3
+          28.05918885289299,
+          28.05918885289299,
+          0.1
         ],
         "centerMm": [
           0,
-          -26.4,
-          0.62
+          3.5,
+          10.765
+        ]
+      },
+      "notes": "Four edges underlap the cover by 0.2 mm. Backing top is 0.005 mm below live framebuffer; not a measured panel/glass thickness."
+    },
+    {
+      "id": "physical-power-key",
+      "kind": "box",
+      "color": "#b8bdbe",
+      "controlId": "power",
+      "sourceIds": [
+        "claw154-left-top-20261201",
+        "claw154-manual-04-20261201"
+      ],
+      "basis": "power label in official manual + measured left-plane photo position; dimensions still image estimates",
+      "geometry": {
+        "sizeMm": [
+          0.7,
+          6.3,
+          0.8
+        ],
+        "centerMm": [
+          -17.9,
+          -0.35651309733338926,
+          5.828254405959498
         ]
       }
+    },
+    {
+      "id": "speaker-aperture-backing",
+      "kind": "box",
+      "color": "#101618",
+      "sourceIds": [
+        "claw154-left-top-20261201"
+      ],
+      "basis": "dark recessed appearance visible behind source apertures; backing depth estimated, not reconstructed electronics",
+      "geometry": {
+        "sizeMm": [
+          0.05,
+          14,
+          4.2
+        ],
+        "centerMm": [
+          -16.75,
+          -0.7,
+          -2
+        ]
+      },
+      "notes": "Shell perforations remain real through-holes. This thin internal dark surface represents only observed recess appearance, not a verified speaker/microphone body or PCB layout."
+    },
+    {
+      "id": "unlabeled-pinhole-backing",
+      "kind": "box",
+      "color": "#101618",
+      "sourceIds": [
+        "claw154-left-top-20261201"
+      ],
+      "basis": "dark recessed appearance visible behind source apertures; backing depth estimated, not reconstructed electronics",
+      "geometry": {
+        "sizeMm": [
+          0.05,
+          1.1,
+          1.1
+        ],
+        "centerMm": [
+          -16.75,
+          11.91960353704051,
+          6.072576934812128
+        ]
+      },
+      "notes": "Shell perforations remain real through-holes. This thin internal dark surface represents only observed recess appearance, not a verified speaker/microphone body or PCB layout."
+    },
+    {
+      "id": "top-aperture-backing-0",
+      "kind": "box",
+      "color": "#101618",
+      "sourceIds": [
+        "claw154-left-top-20261201"
+      ],
+      "basis": "dark recessed appearance visible behind source apertures; backing depth estimated, not reconstructed electronics",
+      "geometry": {
+        "sizeMm": [
+          1.1,
+          0.05,
+          1.1
+        ],
+        "centerMm": [
+          -5.621444888960287,
+          20.35,
+          1.8921079749766203
+        ]
+      },
+      "notes": "Shell perforations remain real through-holes. This thin internal dark surface represents only observed recess appearance, not a verified speaker/microphone body or PCB layout."
+    },
+    {
+      "id": "top-aperture-backing-1",
+      "kind": "box",
+      "color": "#101618",
+      "sourceIds": [
+        "claw154-left-top-20261201"
+      ],
+      "basis": "dark recessed appearance visible behind source apertures; backing depth estimated, not reconstructed electronics",
+      "geometry": {
+        "sizeMm": [
+          1.1,
+          0.05,
+          1.1
+        ],
+        "centerMm": [
+          11.313656565184319,
+          20.35,
+          3.0929150664765173
+        ]
+      },
+      "notes": "Shell perforations remain real through-holes. This thin internal dark surface represents only observed recess appearance, not a verified speaker/microphone body or PCB layout."
     }
   ],
   "referencePhotos": [
@@ -657,20 +695,80 @@
         "mediaType": "application/json; charset=utf-8",
         "archiveName": "claw154-repository-tree.json",
         "notes": "Tree inspected for STEP/STL/3MF/KiCad/DXF/IGES/FCStd; no mechanical model found."
+      },
+      {
+        "id": "claw154-manual-04-20261201",
+        "url": "https://metalio.cloudzao.com/docs/ink154/4.png",
+        "resolvedUrl": "https://metalio.cloudzao.com/docs/ink154/4.png",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T08:22:06.905522+00:00",
+        "bytes": 28843,
+        "sha256": "f612bae6da4f689ddf98ff867ea24df738d35a417d95664577d52005079db0e2",
+        "mediaType": "image/png",
+        "archiveName": "claw154-manual-04.png",
+        "kind": "manufacturer-product-illustration"
+      },
+      {
+        "id": "claw154-left-top-20261201",
+        "url": "https://cloudzaoai.oss-rg-china-mainland.aliyuncs.com/metalio/2026/08/20/9abb4abe8467481fa12f0f744678fb40.png",
+        "resolvedUrl": "https://cloudzaoai.oss-rg-china-mainland.aliyuncs.com/metalio/2026/08/20/9abb4abe8467481fa12f0f744678fb40.png",
+        "fetchedAt": "2026-12-01T10:21:25.864164+00:00",
+        "bytes": 571624,
+        "sha256": "d53d24c4942e7917f01a076ad6c93885ac8d329c7f3b592b6aa10c42f471dffa",
+        "mediaType": "image/png",
+        "status": "fetched",
+        "title": "CLAW 1.54 left/top enclosure photograph",
+        "checkedAt": "2026-12-01",
+        "kind": "manufacturer-documentation",
+        "archiveName": "claw154-burner-candidate.png"
+      },
+      {
+        "id": "claw154-official-product-image-20261201",
+        "url": "https://metalio.cloudzao.com/assets/DZEmEkFC.png",
+        "resolvedUrl": "https://metalio.cloudzao.com/assets/DZEmEkFC.png",
+        "fetchedAt": "2026-12-01T10:21:26.981766+00:00",
+        "bytes": 1347293,
+        "sha256": "4ad824db25e8593b8bec4e04b65e0a1a830a1981b5d267f2c2d9847d769e3d3f",
+        "mediaType": "image/png",
+        "status": "fetched",
+        "title": "CLAW 1.54 official product image",
+        "checkedAt": "2026-12-01",
+        "kind": "manufacturer-documentation",
+        "archiveName": "claw154-product-website.png"
+      },
+      {
+        "id": "official-product-map",
+        "url": "https://metalio.cloudzao.com/assets/BsiS1OQu.js",
+        "resolvedUrl": "https://metalio.cloudzao.com/assets/BsiS1OQu.js",
+        "fetchedAt": "2026-12-01T10:25:13.296842+00:00",
+        "bytes": 1111,
+        "sha256": "f49164494f2fb738b3e926e398a584a7134af5fb9b37580ff289a9c493b098c3",
+        "mediaType": "application/javascript",
+        "status": "fetched",
+        "title": "CloudZao product identity to image mapping",
+        "checkedAt": "2026-12-01",
+        "kind": "manufacturer-documentation"
       }
     ],
     "generator": "tools/build-cloudzao-claw154-model.py",
-    "license": "See NOTICE.md; original generated geometry is MIT, source photo retains upstream rights."
+    "license": "See NOTICE.md; original generated geometry is MIT, source photo retains upstream rights.",
+    "postprocess": {
+      "generator": "tools/repair-cloudzao-round2-20261201.py",
+      "baseModelSha256": "452a2d23dc4859f5e1fc62803d11b9bcc2d10582ef086c01325c98c547cbb87b",
+      "status": "source-based exterior repair; full calibration incomplete"
+    }
   },
   "limitations": [
-    "依据一张官方斜前宣传图估算外廓；中英文产品图相同，不能称为多角度重建。",
+    "初版只有一张官方斜前图；第二轮加入官网明确绑定CLAW1.54的独立左/顶照片，仍非实物计量验收。",
     "35.7×42.8 mm 是按标称1.54寸显示窗口作透视推算的前盖范围，不是厂家整机尺寸或制造公差。",
-    "8.5 mm厚度仅为调试模型的层间距；背面、PCB形状、螺丝和内部布局未取得资料。",
+    "初版8.5mm为调试间距，本轮按独立官网图估算壳深22±3mm；背面、PCB形状、螺丝和内部布局仍未取得资料。",
     "UNKNOWN 主板可在分开查看和透明材质模式中检查；没有虚构元件或走线。",
-    "BOOT/电源按键未确认实物位置，放在独立 DEBUG INPUT 控件区；盖板三个导航键位置按照片近似。",
+    "BOOT实物位置未确认，仍保留独立DEBUG输入；电源键按新取官网手册照片移至左侧低位，三颗盖板导航键按照片近似。",
     "USB-C只有名义接口外观；针序、真实插座型号及深度未知，禁止虚拟线缆插接。",
     "屏幕显示来自实时客体 framebuffer，参考照片中的眼睛图案不进入模拟画面。",
-    "外观验证不等于官方固件启动或实机验证；未完成1:1实体几何验收。"
+    "外观验证不等于官方固件启动或实机验证；未完成1:1实体几何验收。",
+    "官方网页手册提供左侧低位电源键照片；本轮移回该位置，仍缺实测坐标/硬件版次。BOOT仍为独立DEBUG输入，尚未完成实体按键布局。",
+    "第二轮按官网绑定左/顶照片补十个侧孔、一个未标用途侧孔及两个顶孔，PWR移到同应照片坐标；壳深22±3mm为近正交图像估算，非厂家尺寸。GPIO0 BOOT的实体可达性仍未知，取消把独立调试条呈现为实体部件。"
   ],
   "debugPreview": {
     "mode": "photo-derived",
@@ -705,10 +803,13 @@
     }
   },
   "artifacts": {
-    "geometry.bin": "bdc5041024ca717597c1cdca7610cd296651510a67859e93e5641501aec5b793",
+    "geometry.bin": "8e28595b370c987135a4611f7effd45382ceb5400255ee4bd4ace08376d653f1",
     "cover-marks.svg": "f7095bf773be178553d0a111cbd791ad111962883c910ec689f32601bec08c48",
     "reference-front-oblique.jpg": "9c3e494ab297e05139823a08224e34468e128573742eb67069905c824c92285d",
     "NOTICE.md": "16400157771ade72af22e751235dca2bb60ccf5d6d50e7e2dc0143e34572c5ed",
-    "upstream-LICENSE.txt": "0a5a839033bfe18fe75d32b50d9d028912cf876f69ef59c2791aeb2971335d05"
+    "upstream-LICENSE.txt": "0a5a839033bfe18fe75d32b50d9d028912cf876f69ef59c2791aeb2971335d05",
+    "claw154-manual-04.png": "f612bae6da4f689ddf98ff867ea24df738d35a417d95664577d52005079db0e2",
+    "claw154-burner-candidate.png": "d53d24c4942e7917f01a076ad6c93885ac8d329c7f3b592b6aa10c42f471dffa",
+    "claw154-product-website.png": "4ad824db25e8593b8bec4e04b65e0a1a830a1981b5d267f2c2d9847d769e3d3f"
   }
 }

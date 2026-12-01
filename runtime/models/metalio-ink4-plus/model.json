@@ -163,7 +163,16 @@
           -58.41839742720578,
           0.4430657982909998
         ]
-      ]
+      ],
+      "semanticIdentity": {
+        "kind": "removable-card-tray",
+        "sourceIds": [
+          "manufacturer-cad",
+          "plus-hands-on-0667",
+          "plus-hands-on-0659"
+        ],
+        "notes": "Existing manufacturer outer tray. Plus photo shows the actual microSD card on the ejected tray; ordinary INK4 identification uses its own owner report and its own CAD, never the Plus mesh."
+      }
     },
     {
       "sourceComponent": 8,
@@ -300,9 +309,68 @@
       "positionMm": [
         0,
         4.4,
-        3.9649999999999994
-      ]
-    }
+        3.934999999999999
+      ],
+      "assemblyEvidence": {
+        "sourceIds": [
+          "burner-photo"
+        ],
+        "basis": "retained source front plane and reconstructed/CAD cover; offset is rendering tolerance, not measured glass thickness",
+        "coverFrontZMm": 3.9299999999999993,
+        "framebufferOffsetMm": 0.004999999999999893,
+        "physicalStackVerified": false
+      }
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-cover",
+        "parts": [
+          "front-cover",
+          "cover-print",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          24
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Inspection arrangement, not a verified physical assembly; preserves original CAD coordinates at zero."
+      },
+      {
+        "id": "rear-cover",
+        "parts": [
+          "back-cover"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -20
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Manufacturer back closure separated for inspection; original assembly is restored exactly."
+      },
+      {
+        "id": "unknown-pcb",
+        "parts": [
+          "pcb-main",
+          "usb-c"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          12
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Nominal USB visualization follows the UNKNOWN board; actual PCB mount and layout remain unverified."
+      }
+    ]
   },
   "derivedParts": [
     {
@@ -346,6 +414,32 @@
         ]
       },
       "notes": "Transparent vector print from the three visible cover marks; no cover material or firmware UI baked into texture."
+    },
+    {
+      "id": "usb-c",
+      "kind": "connector-visual",
+      "connectorType": "USB-C",
+      "allowConnections": false,
+      "housingVariant": "recessed",
+      "basis": "manufacturer CAD bottom-center aperture + official USB documentation; nominal connector visualization, exact SKU and mount unknown",
+      "sourceIds": [
+        "manufacturer-cad",
+        "burner-photo"
+      ],
+      "geometry": {
+        "centerMm": [
+          0,
+          -61.11499883523579,
+          0
+        ],
+        "rotation": [
+          1.5707963267948966,
+          0,
+          0
+        ],
+        "depthMm": 3
+      },
+      "notes": "New visual socket uses the existing CAD opening; it does not establish mating tolerance, pin order or electrical support."
     }
   ],
   "referencePhotos": [
@@ -396,8 +490,54 @@
         "sha256": "def2e7fea9de1a810eb214416ed6b410d4c788be1cdb596000c84de0e55da16b",
         "archiveName": "ink4-plus-burner-photo.png",
         "mediaType": "image/png"
+      },
+      {
+        "id": "plus-hands-on-0667",
+        "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050667-1795409259750331195692.jpg",
+        "resolvedUrl": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050667-1795409259750331195692.jpg",
+        "fetchedAt": "2026-12-01T10:23:26.918737+00:00",
+        "bytes": 282637,
+        "sha256": "6abaa67654b4dfe4ceacec288ad86a5f5fcb4a0906f6407a5004a483d165a7e5",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "title": "INK4 Plus original bottom photograph",
+        "checkedAt": "2026-12-01",
+        "kind": "product-photo",
+        "archiveName": "plus-hands-on-0667.jpg"
+      },
+      {
+        "id": "plus-hands-on-0659",
+        "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050659-1795409259837277558006.jpg",
+        "resolvedUrl": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050659-1795409259837277558006.jpg",
+        "fetchedAt": "2026-12-01T10:23:28.757233+00:00",
+        "bytes": 317913,
+        "sha256": "128201a810d3b176c3ef851ff174a13932a21031611278e0f0303cc025dc8713",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "title": "INK4 Plus ejected microSD tray photograph",
+        "checkedAt": "2026-12-01",
+        "kind": "product-photo",
+        "archiveName": "plus-hands-on-0659.jpg"
+      },
+      {
+        "id": "plus-owner-bottom",
+        "url": "https://james.cridland.net/blog/2026/review-metalio-eink-4-plus-mechdiy/",
+        "resolvedUrl": "https://james.cridland.net/blog/2026/review-metalio-eink-4-plus-mechdiy/",
+        "fetchedAt": "2026-12-01T10:25:13.169082+00:00",
+        "bytes": 10292,
+        "sha256": "9f8eab063bb9f065295faf84382e39fe9dcc51387e84e728852367ad6eb409a7",
+        "mediaType": "text/html",
+        "status": "fetched",
+        "title": "INK4 Plus owner review and tray observation",
+        "checkedAt": "2026-12-01",
+        "kind": "owner-observation"
       }
-    ]
+    ],
+    "postprocess": {
+      "generator": "tools/repair-cloudzao-round2-20261201.py",
+      "baseModelSha256": "96241185c1e6ed885ab1785512a1c790f680e4e3469de00063b82fd49ef54b10",
+      "status": "source-based exterior repair; full calibration incomplete"
+    }
   },
   "limitations": [
     "厂家 STEP 的原尺寸与全部组件装配保留；原生读取器以毫米输出。",
@@ -411,6 +551,38 @@
     "reference-front.png": "def2e7fea9de1a810eb214416ed6b410d4c788be1cdb596000c84de0e55da16b",
     "NOTICE.md": "f5b979f5283456b977e3bf40f7926b324205f9f3a8f471d8179504c1a20a32ec",
     "geometry.bin": "50ae04a79f2b0c4d90a84635b67f17fb8175e51d65dafddbf1c9609015012330",
-    "cover-marks.svg": "affc266858d521c0597f5a956bb11efbde4b4255e8754f4784fead4301ccfad6"
-  }
+    "cover-marks.svg": "affc266858d521c0597f5a956bb11efbde4b4255e8754f4784fead4301ccfad6",
+    "plus-hands-on-0667.jpg": "6abaa67654b4dfe4ceacec288ad86a5f5fcb4a0906f6407a5004a483d165a7e5",
+    "plus-hands-on-0659.jpg": "128201a810d3b176c3ef851ff174a13932a21031611278e0f0303cc025dc8713"
+  },
+  "connectorAnchors": [
+    {
+      "id": "microsd",
+      "type": "microSD",
+      "parentPart": "cad-detail-7",
+      "positionMm": [
+        -21.067704655775376,
+        -61.08459233816955,
+        -0.5569342017346002
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "allowConnections": false,
+      "sourceIds": [
+        "manufacturer-cad",
+        "plus-hands-on-0667",
+        "plus-hands-on-0659"
+      ],
+      "basis": "manufacturer CAD mouth + independent exact-product hands-on evidence",
+      "notes": "Accessible after ejecting bottom tray; this marks physical tray entrance, not hidden microSD contact center/pin1. Actual internal carrier/mating depth unverified."
+    }
+  ]
 }

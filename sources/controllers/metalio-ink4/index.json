@@ -75,6 +75,19 @@
       },
       "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date.",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "ink4-owner-bottom",
+      "url": "https://www.sina.cn/news/detail/5365276560590413.html",
+      "resolvedUrl": "https://www.sina.cn/news/detail/5365276560590413.html",
+      "fetchedAt": "2026-12-01T10:25:11.652521+00:00",
+      "bytes": 45162,
+      "sha256": "195fbe4c60e2ead963f135deef64557daf9b652d2180a37836a262e0335ecfcd",
+      "mediaType": "text/html",
+      "status": "fetched",
+      "title": "INK4 owner observation of bottom TF tray",
+      "checkedAt": "2026-12-01",
+      "kind": "owner-observation"
     }
   ],
   "model": {

@@ -58,6 +58,61 @@
       },
       "notes": "Only public commit identity and dates are retained; raw account/author fields are omitted. This is not a verified retail release date.",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "claw154-manual-04-20261201",
+      "url": "https://metalio.cloudzao.com/docs/ink154/4.png",
+      "resolvedUrl": "https://metalio.cloudzao.com/docs/ink154/4.png",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T08:22:06.905522+00:00",
+      "bytes": 28843,
+      "sha256": "f612bae6da4f689ddf98ff867ea24df738d35a417d95664577d52005079db0e2",
+      "mediaType": "image/png",
+      "archiveName": "claw154-manual-04.png",
+      "kind": "manufacturer-product-illustration",
+      "title": "claw154 manual 04 20261201",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "claw154-left-top-20261201",
+      "url": "https://cloudzaoai.oss-rg-china-mainland.aliyuncs.com/metalio/2026/08/20/9abb4abe8467481fa12f0f744678fb40.png",
+      "resolvedUrl": "https://cloudzaoai.oss-rg-china-mainland.aliyuncs.com/metalio/2026/08/20/9abb4abe8467481fa12f0f744678fb40.png",
+      "fetchedAt": "2026-12-01T10:21:25.864164+00:00",
+      "bytes": 571624,
+      "sha256": "d53d24c4942e7917f01a076ad6c93885ac8d329c7f3b592b6aa10c42f471dffa",
+      "mediaType": "image/png",
+      "status": "fetched",
+      "title": "CLAW 1.54 left/top enclosure photograph",
+      "checkedAt": "2026-12-01",
+      "kind": "manufacturer-documentation",
+      "archiveName": "claw154-burner-candidate.png"
+    },
+    {
+      "id": "claw154-official-product-image-20261201",
+      "url": "https://metalio.cloudzao.com/assets/DZEmEkFC.png",
+      "resolvedUrl": "https://metalio.cloudzao.com/assets/DZEmEkFC.png",
+      "fetchedAt": "2026-12-01T10:21:26.981766+00:00",
+      "bytes": 1347293,
+      "sha256": "4ad824db25e8593b8bec4e04b65e0a1a830a1981b5d267f2c2d9847d769e3d3f",
+      "mediaType": "image/png",
+      "status": "fetched",
+      "title": "CLAW 1.54 official product image",
+      "checkedAt": "2026-12-01",
+      "kind": "manufacturer-documentation",
+      "archiveName": "claw154-product-website.png"
+    },
+    {
+      "id": "official-product-map",
+      "url": "https://metalio.cloudzao.com/assets/BsiS1OQu.js",
+      "resolvedUrl": "https://metalio.cloudzao.com/assets/BsiS1OQu.js",
+      "fetchedAt": "2026-12-01T10:25:13.296842+00:00",
+      "bytes": 1111,
+      "sha256": "f49164494f2fb738b3e926e398a584a7134af5fb9b37580ff289a9c493b098c3",
+      "mediaType": "application/javascript",
+      "status": "fetched",
+      "title": "CloudZao product identity to image mapping",
+      "checkedAt": "2026-12-01",
+      "kind": "manufacturer-documentation"
     }
   ],
   "model": {

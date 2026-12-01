@@ -3,6 +3,63 @@
   "id": "cloudzao-sources",
   "files": [
     {
+      "path": "web/platform/assets/cloudzao-claw-154/claw154-burner-candidate.png",
+      "addedAfterImport": true,
+      "sha256": "d53d24c4942e7917f01a076ad6c93885ac8d329c7f3b592b6aa10c42f471dffa",
+      "bytes": 571624,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
+          "payloadSha256": "d53d24c4942e7917f01a076ad6c93885ac8d329c7f3b592b6aa10c42f471dffa",
+          "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        }
+      ],
+      "storage": {
+        "module": "cloudzao-sources",
+        "path": "objects/d5/d53d24c4942e7917f01a076ad6c93885ac8d329c7f3b592b6aa10c42f471dffa.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/cloudzao-claw-154/claw154-manual-04.png",
+      "addedAfterImport": true,
+      "sha256": "f612bae6da4f689ddf98ff867ea24df738d35a417d95664577d52005079db0e2",
+      "bytes": 28843,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
+          "payloadSha256": "f612bae6da4f689ddf98ff867ea24df738d35a417d95664577d52005079db0e2",
+          "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        }
+      ],
+      "storage": {
+        "module": "cloudzao-sources",
+        "path": "objects/f6/f612bae6da4f689ddf98ff867ea24df738d35a417d95664577d52005079db0e2.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/cloudzao-claw-154/claw154-product-website.png",
+      "addedAfterImport": true,
+      "sha256": "4ad824db25e8593b8bec4e04b65e0a1a830a1981b5d267f2c2d9847d769e3d3f",
+      "bytes": 1347293,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
+          "payloadSha256": "4ad824db25e8593b8bec4e04b65e0a1a830a1981b5d267f2c2d9847d769e3d3f",
+          "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        }
+      ],
+      "storage": {
+        "module": "cloudzao-sources",
+        "path": "objects/4a/4ad824db25e8593b8bec4e04b65e0a1a830a1981b5d267f2c2d9847d769e3d3f.png"
+      }
+    },
+    {
       "path": "web/platform/assets/cloudzao-claw-154/model-plan.json",
       "sha256": "a9583fc2b476d2917288585c8306d51da414056154da22063fa372c0940b7e66",
       "bytes": 17450,
@@ -10,6 +67,25 @@
       "storage": {
         "module": "cloudzao-sources",
         "path": "models/cloudzao-claw-154/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/cloudzao-claw4/claw4-manual-01.png",
+      "addedAfterImport": true,
+      "sha256": "6c94e9739b7ad6582bf13c1e61d66bda339f35699950c6e837e703a2cd4f56ee",
+      "bytes": 54718,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
+          "payloadSha256": "6c94e9739b7ad6582bf13c1e61d66bda339f35699950c6e837e703a2cd4f56ee",
+          "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        }
+      ],
+      "storage": {
+        "module": "cloudzao-sources",
+        "path": "objects/6c/6c94e9739b7ad6582bf13c1e61d66bda339f35699950c6e837e703a2cd4f56ee.png"
       }
     },
     {
@@ -50,6 +126,44 @@
       "storage": {
         "module": "cloudzao-sources",
         "path": "models/metalio-ink4-plus/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/metalio-ink4-plus/plus-hands-on-0659.jpg",
+      "addedAfterImport": true,
+      "sha256": "128201a810d3b176c3ef851ff174a13932a21031611278e0f0303cc025dc8713",
+      "bytes": 317913,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
+          "payloadSha256": "128201a810d3b176c3ef851ff174a13932a21031611278e0f0303cc025dc8713",
+          "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        }
+      ],
+      "storage": {
+        "module": "cloudzao-sources",
+        "path": "objects/12/128201a810d3b176c3ef851ff174a13932a21031611278e0f0303cc025dc8713.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/metalio-ink4-plus/plus-hands-on-0667.jpg",
+      "addedAfterImport": true,
+      "sha256": "6abaa67654b4dfe4ceacec288ad86a5f5fcb4a0906f6407a5004a483d165a7e5",
+      "bytes": 282637,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-cloudzao-20261201/adoption.json",
+          "payloadSha256": "6abaa67654b4dfe4ceacec288ad86a5f5fcb4a0906f6407a5004a483d165a7e5",
+          "scope": "CAD/photo visual model/ports; unresolved BOOT and mechanical mating remain draft"
+        }
+      ],
+      "storage": {
+        "module": "cloudzao-sources",
+        "path": "objects/6a/6abaa67654b4dfe4ceacec288ad86a5f5fcb4a0906f6407a5004a483d165a7e5.jpg"
       }
     },
     {
@@ -112,23 +226,23 @@
     },
     {
       "path": "controllers/cloudzao-claw-154/index.json",
-      "sha256": "e89e94dd42e55cedcaab884cd2d225103afbc61a8f961947bd1bd1413260704f",
-      "bytes": 2724
+      "sha256": "260fd394ba408efcfcb88453c05b81f4e2070ffdf1e5f19de309a54f3d10f6a0",
+      "bytes": 5190
     },
     {
       "path": "controllers/cloudzao-claw4/index.json",
-      "sha256": "8affb7c7ad9b51f964f803c7cd173d2b7b79f826652629a1bf7a629c72f3aae0",
-      "bytes": 6261
-    },
-    {
-      "path": "controllers/metalio-ink4/index.json",
-      "sha256": "7adf1797bd5491531341d13742d5d72c75d171b61d8e4206e3b5a01a8fb647cb",
-      "bytes": 3286
+      "sha256": "6adfd4d9b3bc6d3562f9f1518b5b94e13c7866dac6b333f790f1a79be28dd5a4",
+      "bytes": 6848
     },
     {
       "path": "controllers/metalio-ink4-plus/index.json",
-      "sha256": "61fe9e5b9399420f765e46773ae9331c2c7f7fd00f433dd5bbf5fea43303b73b",
-      "bytes": 3416
+      "sha256": "e5802b1b0175de54c88ed94cf3a20bf87810968be363ad1c85f7fd15bd0b6a72",
+      "bytes": 5366
+    },
+    {
+      "path": "controllers/metalio-ink4/index.json",
+      "sha256": "4b2bcf75addfd4836f19d40c272bef4c56816ffd0cb53b9078c38bc77c42b764",
+      "bytes": 3826
     },
     {
       "path": "shared/model-owners.json",
