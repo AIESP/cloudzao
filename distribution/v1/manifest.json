@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "encoderSha256": "dc8a735316bf8d60dd67778d3a89092f5c94ff4d575c3878d4975b8623b57373",
+  "objects": [
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/4336b53fa68e33f4bf796e4d0260a76849635f4b712d71b28cadc248cc1a6ba4.bin.gz",
+      "wire": {
+        "sha256": "4336b53fa68e33f4bf796e4d0260a76849635f4b712d71b28cadc248cc1a6ba4",
+        "bytes": 21828,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "8e28595b370c987135a4611f7effd45382ceb5400255ee4bd4ace08376d653f1",
+        "bytes": 206784
+      },
+      "sources": [
+        {
+          "logicalPath": "cloudzao-claw-154/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "4336b53fa68e33f4bf796e4d0260a76849635f4b712d71b28cadc248cc1a6ba4",
+            "bytes": 21828,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "cloudzao",
+            "commit": "93fca6fc1439e2d172ba3b96ecb6798584fd0783",
+            "path": "runtime/objects/8e/8e28595b370c987135a4611f7effd45382ceb5400255ee4bd4ace08376d653f1.bin",
+            "sha256": "8e28595b370c987135a4611f7effd45382ceb5400255ee4bd4ace08376d653f1",
+            "bytes": 206784
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/4aaaf3fb7e4ff8991ee9c4462f7f0509daf3d78b238ed9068b6f40dc03dd43c4.bin.gz",
+      "wire": {
+        "sha256": "4aaaf3fb7e4ff8991ee9c4462f7f0509daf3d78b238ed9068b6f40dc03dd43c4",
+        "bytes": 399283,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "50ae04a79f2b0c4d90a84635b67f17fb8175e51d65dafddbf1c9609015012330",
+        "bytes": 3230712
+      },
+      "sources": [
+        {
+          "logicalPath": "metalio-ink4-plus/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "4aaaf3fb7e4ff8991ee9c4462f7f0509daf3d78b238ed9068b6f40dc03dd43c4",
+            "bytes": 399283,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "cloudzao",
+            "commit": "93fca6fc1439e2d172ba3b96ecb6798584fd0783",
+            "path": "runtime/objects/50/50ae04a79f2b0c4d90a84635b67f17fb8175e51d65dafddbf1c9609015012330.bin",
+            "sha256": "50ae04a79f2b0c4d90a84635b67f17fb8175e51d65dafddbf1c9609015012330",
+            "bytes": 3230712
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/9198a51d936d0855b38aa69140f4bfe737caa24a69bfe04bbcf84841b8c1e8e8.bin.gz",
+      "wire": {
+        "sha256": "9198a51d936d0855b38aa69140f4bfe737caa24a69bfe04bbcf84841b8c1e8e8",
+        "bytes": 28258,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "4886dd75eaa8da3170346a8eef841cc9542839cdf20e2db542abb2b93f3178c2",
+        "bytes": 420192
+      },
+      "sources": [
+        {
+          "logicalPath": "cloudzao-claw4/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "9198a51d936d0855b38aa69140f4bfe737caa24a69bfe04bbcf84841b8c1e8e8",
+            "bytes": 28258,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "cloudzao",
+            "commit": "93fca6fc1439e2d172ba3b96ecb6798584fd0783",
+            "path": "runtime/objects/2f/2f665fa33a446b30399fddff1d112931edb9de9c2df8adbfc913c9271c797d4c.bin.gz",
+            "sha256": "2f665fa33a446b30399fddff1d112931edb9de9c2df8adbfc913c9271c797d4c",
+            "bytes": 52568
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/cdb359e3529fd90c093c61e14221df5ae8470a2b5762cab1ddafa614ddf42d13.bin.gz",
+      "wire": {
+        "sha256": "cdb359e3529fd90c093c61e14221df5ae8470a2b5762cab1ddafa614ddf42d13",
+        "bytes": 1733083,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "5ea938b123fc33eca9604cf384fe48f4fdc9e76e8d54330d93ba8ec333a2e6c0",
+        "bytes": 11268720
+      },
+      "sources": [
+        {
+          "logicalPath": "metalio-ink4/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "cdb359e3529fd90c093c61e14221df5ae8470a2b5762cab1ddafa614ddf42d13",
+            "bytes": 1733083,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "cloudzao",
+            "commit": "93fca6fc1439e2d172ba3b96ecb6798584fd0783",
+            "path": "runtime/objects/5e/5ea938b123fc33eca9604cf384fe48f4fdc9e76e8d54330d93ba8ec333a2e6c0.bin",
+            "sha256": "5ea938b123fc33eca9604cf384fe48f4fdc9e76e8d54330d93ba8ec333a2e6c0",
+            "bytes": 11268720
+          }
+        }
+      ]
+    }
+  ]
+}
