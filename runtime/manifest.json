@@ -347,18 +347,31 @@
     },
     {
       "path": "web/platform/assets/metalio-ink4/geometry.bin",
-      "sha256": "5cf0143016ab987794ac29fcf582860b7288f61f3569fc4cd1233ed25213a626",
-      "bytes": 11189232,
+      "sha256": "5ea938b123fc33eca9604cf384fe48f4fdc9e76e8d54330d93ba8ec333a2e6c0",
+      "bytes": 11268720,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
-        "path": "objects/5c/5cf0143016ab987794ac29fcf582860b7288f61f3569fc4cd1233ed25213a626.bin"
-      }
+        "path": "objects/5e/5ea938b123fc33eca9604cf384fe48f4fdc9e76e8d54330d93ba8ec333a2e6c0.bin"
+      },
+      "migrationSource": {
+        "sha256": "5cf0143016ab987794ac29fcf582860b7288f61f3569fc4cd1233ed25213a626",
+        "bytes": 11189232,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/metalio-ink4/model.json",
-      "sha256": "02c13ded8e10e351d861eb9e002d848f3d2327bfd79bbf4c46b7718a3947fbe1",
-      "bytes": 18595,
+      "sha256": "a624df823963e58c97d938f571efbc94052e394eb824455f7cbcb0c8d1cb0eac",
+      "bytes": 22850,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
@@ -381,8 +394,33 @@
           "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
           "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
           "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/metalio-ink4/rear-source-print.png",
+      "addedAfterImport": true,
+      "sha256": "cb3d320dc7f683a4feaad4ed4465f1ddea7205499b2fe934755b1c7fac28323a",
+      "bytes": 1915,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "cloudzao-runtime",
+        "path": "objects/cb/cb3d320dc7f683a4feaad4ed4465f1ddea7205499b2fe934755b1c7fac28323a.png"
+      }
     },
     {
       "path": "web/platform/assets/metalio-ink4/reference-front.png",
@@ -470,8 +508,8 @@
     },
     {
       "path": "web/platform/knowledge/metalio-ink4.json",
-      "sha256": "f5ffe717791b8450b0bb466127e77f2dff2065fb40438f7570112f385e0f26cf",
-      "bytes": 25228,
+      "sha256": "b959d249f18e7ca8430e2dec8dfd53c9e110948e8ffe552d51c9ff4065a74faf",
+      "bytes": 30461,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
@@ -488,6 +526,12 @@
           "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
           "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
           "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     }

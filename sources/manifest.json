@@ -178,13 +178,26 @@
     },
     {
       "path": "web/platform/assets/metalio-ink4/model-plan.json",
-      "sha256": "58838aa3e1acbf014f0490bf0e7c3fea78776af5425e200d510e01a440d73b5e",
-      "bytes": 8562,
+      "sha256": "1998e40f6986e8688c9d4d2b71be5a46152245af7cb9ca11e84ce5cf75f7295d",
+      "bytes": 20787,
       "mode": 420,
       "storage": {
         "module": "cloudzao-sources",
         "path": "models/metalio-ink4/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "58838aa3e1acbf014f0490bf0e7c3fea78776af5425e200d510e01a440d73b5e",
+        "bytes": 8562,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/metalio-ink4/reference-front-back.png",

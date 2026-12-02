@@ -86,49 +86,175 @@
       "sourceComponent": 0,
       "name": "side-long",
       "role": "button",
-      "color": "#ff851a"
+      "color": "#ff851a",
+      "byteOffset": 0,
+      "vertexCount": 71220,
+      "boundsMm": [
+        [
+          28.170001298189163,
+          -7.188502073287964,
+          -1.2500481680035591
+        ],
+        [
+          32.40000084042549,
+          15.411500215530396,
+          1.2504091188311577
+        ]
+      ]
     },
     {
       "sourceComponent": 1,
       "name": "side-medium",
       "role": "button",
-      "color": "#ff851a"
+      "color": "#ff851a",
+      "byteOffset": 1709280,
+      "vertexCount": 71220,
+      "boundsMm": [
+        [
+          28.170001298189163,
+          22.80269169807434,
+          -1.2500481680035591
+        ],
+        [
+          32.40000084042549,
+          33.4026939868927,
+          1.2504091188311577
+        ]
+      ]
     },
     {
       "sourceComponent": 2,
       "name": "back-cover",
       "role": "cover",
-      "color": "#c9c9d1"
+      "color": "#c9c9d1",
+      "byteOffset": 11189232,
+      "vertexCount": 3312,
+      "boundsMm": [
+        [
+          -29.670000076293945,
+          -51.33000183105469,
+          -3.4000000953674316
+        ],
+        [
+          29.670001983642578,
+          51.33000183105469,
+          -2.703967332839966
+        ]
+      ],
+      "basis": "photo-measurement",
+      "sourceIds": [
+        "manufacturer-cad",
+        "front-back"
+      ],
+      "notes": "Manufacturer CAD body retained; photo-derived unlabeled rear opening is a local Boolean export variant. Original full native triangle bytes remain in the unchanged binary prefix/source.stl. Aperture purpose/depth/inner hardware and revision-specific fit unknown; no RESET/BOOT/control/graph mapping."
     },
     {
       "sourceComponent": 3,
       "name": "side-short",
       "role": "button",
-      "color": "#ff851a"
+      "color": "#ff851a",
+      "byteOffset": 3479328,
+      "vertexCount": 71220,
+      "boundsMm": [
+        [
+          28.170001298189163,
+          -20.34409213066101,
+          -1.25006914883852
+        ],
+        [
+          32.40000084042549,
+          -13.444090604782104,
+          1.2508821412920952
+        ]
+      ]
     },
     {
       "sourceComponent": 4,
       "name": "shell-rim",
       "role": "shell",
-      "color": "#e1e3e1"
+      "color": "#e1e3e1",
+      "byteOffset": 5188608,
+      "vertexCount": 210510,
+      "boundsMm": [
+        [
+          -31.83286216855049,
+          -53.4929416179657,
+          -3.400000087916851
+        ],
+        [
+          31.83286216855049,
+          53.4929416179657,
+          3.400000087916851
+        ]
+      ]
     },
     {
       "sourceComponent": 5,
       "name": "front-cover",
       "role": "cover",
-      "color": "#c9c9d1"
+      "color": "#c9c9d1",
+      "byteOffset": 10240848,
+      "vertexCount": 2532,
+      "boundsMm": [
+        [
+          -29.68000003695488,
+          -51.33999514579773,
+          2.4500002786517143
+        ],
+        [
+          29.679999619722366,
+          51.33999943733215,
+          3.449999801814556
+        ]
+      ]
     },
     {
       "sourceComponent": 6,
       "name": "cad-detail-6",
       "role": "cad-detail",
-      "color": "#777c77"
+      "color": "#777c77",
+      "byteOffset": 10301616,
+      "vertexCount": 28548,
+      "boundsMm": [
+        [
+          -26.224183291196823,
+          -50.803404569625854,
+          -0.465605266392231
+        ],
+        [
+          -11.524182051420212,
+          -23.303404569625854,
+          0.544394962489605
+        ]
+      ]
     },
     {
       "sourceComponent": 7,
       "name": "cad-detail-7",
       "role": "cad-detail",
-      "color": "#777c77"
+      "color": "#777c77",
+      "byteOffset": 10986768,
+      "vertexCount": 8436,
+      "boundsMm": [
+        [
+          -26.954169005155563,
+          -53.44959902763367,
+          -0.9022071436047554
+        ],
+        [
+          -8.654169768095016,
+          -50.803404569625854,
+          1.0977930948138237
+        ]
+      ],
+      "semanticIdentity": {
+        "kind": "removable-card-tray",
+        "sourceIds": [
+          "manufacturer-cad",
+          "ink4-owner-bottom"
+        ],
+        "notes": "Existing manufacturer outer tray. Plus photo shows the actual microSD card on the ejected tray; ordinary INK4 identification uses its own owner report and its own CAD, never the Plus mesh."
+      }
     }
   ],
   "dimensions": {
@@ -154,8 +280,17 @@
       "positionMm": [
         0,
         4.4,
-        3.4849998018145563
-      ]
+        3.454999801814556
+      ],
+      "assemblyEvidence": {
+        "sourceIds": [
+          "burner-photo"
+        ],
+        "basis": "retained source front plane and reconstructed/CAD cover; offset is rendering tolerance, not measured glass thickness",
+        "coverFrontZMm": 3.449999801814556,
+        "framebufferOffsetMm": 0.004999999999999893,
+        "physicalStackVerified": false
+      }
     },
     "buttons": [
       {
@@ -212,13 +347,68 @@
         ],
         "notes": "Cover mark geometry from retained manufacturer photo; control coordinates from fixed config.h, not GPIO."
       }
+    ],
+    "inspectionGroups": [
+      {
+        "id": "front-cover",
+        "parts": [
+          "front-cover",
+          "cover-print",
+          "live-display",
+          "cover-key:home",
+          "cover-key:next",
+          "cover-key:previous"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          24
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Inspection arrangement, not a verified physical assembly; preserves original CAD coordinates at zero."
+      },
+      {
+        "id": "rear-cover",
+        "parts": [
+          "back-cover",
+          "rear-source-print",
+          "rear-aperture-recess-shade"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -20
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Manufacturer back closure separated for inspection; original assembly is restored exactly."
+      },
+      {
+        "id": "unknown-pcb",
+        "parts": [
+          "pcb-main",
+          "usb-c"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          12
+        ],
+        "sourceIds": [
+          "manufacturer-cad"
+        ],
+        "notes": "Nominal USB visualization follows the UNKNOWN board; actual PCB mount and layout remain unverified."
+      }
     ]
   },
   "derivedParts": [
     {
       "id": "pcb-main",
       "kind": "pcb-placeholder",
-      "basis": "unknown",
+      "basis": "conservative UNKNOWN envelope excludes measured occupied manufacturer CAD at this layer; not an actual PCB outline",
       "sourceIds": [
         "manufacturer-cad"
       ],
@@ -232,9 +422,137 @@
           0,
           0,
           0
-        ]
+        ],
+        "shape": "polygon",
+        "outlineMm": [
+          [
+            27.83286216855049,
+            -26.758700561523437
+          ],
+          [
+            27.83286216855049,
+            -30.87352066040039
+          ],
+          [
+            24.520176696777344,
+            -30.87352066040039
+          ],
+          [
+            24.520176696777344,
+            -34.28647918701172
+          ],
+          [
+            27.83286216855049,
+            -34.28647918701172
+          ],
+          [
+            27.83286216855049,
+            -46.4929416179657
+          ],
+          [
+            -11.324182319641114,
+            -46.4929416179657
+          ],
+          [
+            -11.324182319641114,
+            -23.103403854370118
+          ],
+          [
+            -26.424184036254882,
+            -23.103403854370118
+          ],
+          [
+            -26.424184036254882,
+            -46.4929416179657
+          ],
+          [
+            -27.83286216855049,
+            -46.4929416179657
+          ],
+          [
+            -27.83286216855049,
+            -16.364033889770507
+          ],
+          [
+            -23.817581939697266,
+            -16.364033889770507
+          ],
+          [
+            -23.817581939697266,
+            -12.551080513000489
+          ],
+          [
+            -27.83286216855049,
+            -12.551080513000489
+          ],
+          [
+            -27.83286216855049,
+            46.4929416179657
+          ],
+          [
+            27.83286216855049,
+            46.4929416179657
+          ],
+          [
+            27.83286216855049,
+            43.88274307250977
+          ],
+          [
+            22.55,
+            43.88274307250977
+          ],
+          [
+            22.55,
+            36.00000076293945
+          ],
+          [
+            27.83286216855049,
+            36.00000076293945
+          ],
+          [
+            27.83286216855049,
+            -23.34574966430664
+          ],
+          [
+            24.520176696777344,
+            -23.34574966430664
+          ],
+          [
+            24.520176696777344,
+            -26.758700561523437
+          ]
+        ],
+        "holesMm": [
+          [
+            [
+              14.799999046325684,
+              36.011315155029294
+            ],
+            [
+              16.45,
+              36.011315155029294
+            ],
+            [
+              16.45,
+              45.24999923706055
+            ],
+            [
+              14.799999046325684,
+              45.24999923706055
+            ]
+          ]
+        ],
+        "labelSizeMm": [
+          30,
+          7
+        ],
+        "labelOffsetMm": [
+          0,
+          0
+        ],
+        "labelSide": "both"
       },
-      "notes": "External CAD is not PCB layout; conservative blank UNKNOWN placeholder."
+      "notes": "Preserves UNKNOWN on both sides. Cutouts exclude the measured intersections plus 0.2 mm chosen visualization clearance. This is a fitted placeholder, not evidence for real board edge, mounting, traces or thickness."
     },
     {
       "id": "cover-print",
@@ -256,6 +574,82 @@
         ]
       },
       "notes": "Transparent vector print from the three visible cover marks; no cover material or firmware UI baked into texture."
+    },
+    {
+      "id": "usb-c",
+      "kind": "connector-visual",
+      "connectorType": "USB-C",
+      "allowConnections": false,
+      "housingVariant": "recessed",
+      "basis": "manufacturer CAD bottom-center aperture + official USB documentation; nominal connector visualization, exact SKU and mount unknown",
+      "sourceIds": [
+        "manufacturer-cad",
+        "burner-photo"
+      ],
+      "geometry": {
+        "centerMm": [
+          0,
+          -53.5129416179657,
+          0
+        ],
+        "rotation": [
+          1.5707963267948966,
+          0,
+          0
+        ],
+        "depthMm": 3
+      },
+      "notes": "New visual socket uses the existing CAD opening; it does not establish mating tolerance, pin order or electrical support."
+    },
+    {
+      "id": "rear-source-print",
+      "kind": "label",
+      "basis": "photo-measurement",
+      "sourceIds": [
+        "front-back"
+      ],
+      "texture": "rear-source-print.png",
+      "geometry": {
+        "sizeMm": [
+          25.368401858000063,
+          17.478750258170326
+        ],
+        "centerMm": [
+          -0.22059393449787024,
+          -0.11062488242470181,
+          -3.405000087916851
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      },
+      "notes": "White manufacturer print extracted from fixed exact-SKU rear illustration, with transparent background; dimensions/position are image estimates, not a separate paper label. Rendering offset 0.005mm; no static screen content."
+    },
+    {
+      "id": "rear-aperture-recess-shade",
+      "kind": "cylinder",
+      "color": "#101618",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "front-back"
+      ],
+      "geometry": {
+        "radiusMm": 1.1,
+        "depthMm": 0.04,
+        "radialSegments": 64,
+        "centerMm": [
+          19.017817842430272,
+          39.667572820504795,
+          -2.6239673402905463
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Only the dark recessed appearance visible in the exact-SKU rear illustration. Depth0.08mm behind the known cover inner face is a viewing estimate; this is not a microphone/reset/sensor body or a verified physical mounting relation. Follows the rear aperture as a viewing companion during inspection."
     }
   ],
   "catalog": {
@@ -355,10 +749,47 @@
     ]
   ],
   "limitations": [
-    "厂家 STL 的全部原始三角形与组件装配保留；STL 无显式单位，按与标称屏幕及产品图相符的毫米解释。",
+    "厂家原始STL及所有原始三角形字节仍完整保留；当前背盖渲染使用另行追加的照片小孔裁切变体，其余CAD组件与原装配坐标不变。STL无显式单位，按屏幕与产品图的毫米解释。",
     "显示有效区及盖板印刷标记依据官方照片/屏幕标称对角线推算，不代表内部器件或触摸坐标已校准。",
     "厂家外观模型不含可核验的完整PCB布局；内部为UNKNOWN空白占位，不将不明CAD细节冒称具体电子器件。",
     "尚未与实物/独立尺寸图完成完整1:1验收；侧键物理顺序未绑定电气控制。",
-    "MakerWorld模型为CC BY-NC 4.0；独立于代码仓库的MIT许可证。"
-  ]
+    "MakerWorld模型为CC BY-NC 4.0；独立于代码仓库的MIT许可证。",
+    "背面未标用途小孔及白色印刷按固定官方正背示意图估计，孔位约±0.6mm、孔径约±0.35mm；不证明实物深度、内部器件、GPIO0/RESET/BOOT或制造插合。原始照片/CAD无隐藏层叠依据。",
+    "背面小孔的暗色背衬仅表示源图可见凹腔暗部；隐蔽深度为查看估计，不是实测内部元件或制造/安装关系。"
+  ],
+  "rearVisibleRepair": {
+    "generator": "tools/repair-cloudzao-ink4-rear-visible-20261202.py",
+    "beforeModelSha256": "02c13ded8e10e351d861eb9e002d848f3d2327bfd79bbf4c46b7718a3947fbe1",
+    "originalGeometryPrefixSha256": "5cf0143016ab987794ac29fcf582860b7288f61f3569fc4cd1233ed25213a626",
+    "originalGeometryPrefixBytes": 11189232,
+    "originalBackCoverPart": {
+      "sourceComponent": 2,
+      "name": "back-cover",
+      "role": "cover",
+      "color": "#c9c9d1",
+      "byteOffset": 3418560,
+      "vertexCount": 2532,
+      "boundsMm": [
+        [
+          -29.669999569654465,
+          -51.33000063896179,
+          -3.400000087916851
+        ],
+        [
+          29.670001298189163,
+          51.33000087738037,
+          -2.7039673402905464
+        ]
+      ]
+    },
+    "method": "Local source-photo aperture variant appended after unchanged binary prefix; all other native parts retain exact offsets/counts/bytes. White source print isolated independently.",
+    "physicalAssemblyVerified": false
+  },
+  "rearRecessAppearance": {
+    "generator": "tools/repair-cloudzao-ink4-recess-appearance-20261202.py",
+    "beforeModelSha256": "633490b6cdaf54e5658910794b6ee8f9b8d3b65dd45fa2983551c347b160b61b",
+    "beforeSourceCommit": "33e4cf721ae1ec38af753e715f54f347c25ec12b",
+    "scope": "Source-visible dark cavity presentation; native geometry, aperture size/position, print, screen, anchors, controls and electrical permissions unchanged.",
+    "physicalHardwareIdentity": "unknown"
+  }
 }

@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "readme"
   ],
-  "updatedAt": "2026-12-01T17:55:08Z",
+  "updatedAt": "2026-12-01T23:52:40.799991Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "CloudZao",
@@ -400,6 +400,89 @@
       ],
       "method": "读取 model.json、最终网格及 numeric-checks.json 的中心/四边采样、开口轴线和背托覆盖量。",
       "notes": "显示有效区、玻璃/盖板、屏幕模组及前光的真实厚度与固定支撑未获证实。"
+    },
+    {
+      "id": "model-visible-rear-variant-20261202",
+      "label": "背面可见错漏修复与当前局部变体绑定",
+      "value": {
+        "supersedesCurrentBindingFact": "model-artifact-binding-round04",
+        "beforeModelJsonSha256": "02c13ded8e10e351d861eb9e002d848f3d2327bfd79bbf4c46b7718a3947fbe1",
+        "modelJsonSha256": "633490b6cdaf54e5658910794b6ee8f9b8d3b65dd45fa2983551c347b160b61b",
+        "storedBinarySha256": "5ea938b123fc33eca9604cf384fe48f4fdc9e76e8d54330d93ba8ec333a2e6c0",
+        "modelPlanSha256": "86a412110aebd3d046b19eefcdde3a79ac777a80e7e2f859e5dd6398af8d8fde",
+        "derivedRearPrintSha256": "cb3d320dc7f683a4feaad4ed4465f1ddea7205499b2fe934755b1c7fac28323a",
+        "sourceCommit": "33e4cf721ae1ec38af753e715f54f347c25ec12b",
+        "evidencePlanPath": "docs/platform/evidence/ports-cloudzao-20261201/full4-visible-20261202/ink4-rear/change-plan.json",
+        "evidencePlanSha256": "9fc3e94a954a193080e39c2271c46edac83d013b5b41d5e1e3d937b4f4c64eda",
+        "originalGeometryPrefixSha256": "5cf0143016ab987794ac29fcf582860b7288f61f3569fc4cd1233ed25213a626",
+        "originalGeometryPrefixBytes": 11189232,
+        "variantScope": "背盖局部照片小孔裁切变体与透明白色印刷；原CAD文件/原三角字节前缀保留，屏幕/旧部件/端口锚点与法向不变",
+        "aperture": {
+          "centerMm": [
+            19.017817842430272,
+            39.667572820504795
+          ],
+          "radiusMm": 0.9,
+          "positionUncertaintyMm": 0.6,
+          "diameterUncertaintyMm": 0.35,
+          "purpose": "unknown; no RESET/BOOT/GPIO/control/graph identity assigned",
+          "innerHardwareAndDepth": "unknown; no BOM or manufacturing-fit assertion"
+        },
+        "visibleScreenFit": {
+          "state": "visual-fit-bounded",
+          "basis": "25局部盖面采样、正面四边和四向侧斜/近景；无实际可见漏缝、明显凸出或过深下陷",
+          "localAaAboveCoverMm": 0.0049999925494192965,
+          "physicalStackState": "physical-unknown",
+          "evidencePath": "docs/platform/evidence/ports-cloudzao-20261201/full4-visible-20261202/visible-fit-after-record/assessment.json",
+          "evidenceSha256": "e2ea8e41d8f6d524d06aa055e08777e9e84a8a2346659681b25553d80499048c",
+          "evidenceSourceCommit": "de0d26e1"
+        },
+        "fullPhysicalAssemblyVerified": false
+      },
+      "basis": "image-measurement",
+      "uncertainty": "照片孔位约±0.6mm、孔径约±0.35mm；SHA/字节与查看变换为确定性读数，不代表玻璃/隐藏器件制造公差。",
+      "sourceIds": [
+        "front-back",
+        "manufacturer-cad"
+      ],
+      "method": "固定本SKU官方正背图的像素到CAD背盖毫米映射；背盖孔变体与白印刷独立重建、真实生产查看器默认/侧斜/展开复位、原部件/端口和承载检查。",
+      "notes": "此条给出33e4局部变体的当前派生绑定；原19事实、所有来源/抓取时间/rawassets保留为历史。孔位/孔径为照片估计；可见屏壳关系与隐藏物理层叠分开。"
+    },
+    {
+      "id": "model-visible-recess-appearance-20261202",
+      "label": "背面暗孔展示外观与最终模型绑定",
+      "value": {
+        "supersedesCurrentBindingFact": "model-visible-rear-variant-20261202",
+        "beforeModelJsonSha256": "633490b6cdaf54e5658910794b6ee8f9b8d3b65dd45fa2983551c347b160b61b",
+        "modelJsonSha256": "a624df823963e58c97d938f571efbc94052e394eb824455f7cbcb0c8d1cb0eac",
+        "storedBinarySha256": "5ea938b123fc33eca9604cf384fe48f4fdc9e76e8d54330d93ba8ec333a2e6c0",
+        "modelPlanSha256": "1998e40f6986e8688c9d4d2b71be5a46152245af7cb9ca11e84ce5cf75f7295d",
+        "sourceCommit": "de0d26e127a6f743b111bcf59b43260d165e91ad",
+        "evidencePlanPath": "docs/platform/evidence/ports-cloudzao-20261201/full4-visible-20261202/ink4-recess-after33e4/change-plan.json",
+        "evidencePlanSha256": "28e5bf24cb24dd9826b55c962427ab3d665ffe1b6295e2966b1a094ac9fe41d4",
+        "scope": "仅添加源图暗孔的展示背衬；原孔、白印刷、CAD/二进制/纹理、屏幕、锚点、法向与权限不变",
+        "hardwareIdentityAndMount": "unknown; no microphone/reset/BOOT/sensor or real mounting assertion",
+        "visibleScreenFit": "visual-fit-bounded",
+        "physicalStackState": "physical-unknown",
+        "observedApertureMedianRgbBefore": [
+          150,
+          164,
+          152
+        ],
+        "observedApertureMedianRgbAfter": [
+          36,
+          40,
+          41
+        ],
+        "colorMethodScope": "实际渲染暗部对比，不是实物光度校准"
+      },
+      "basis": "image-measurement",
+      "uncertainty": "源图只支持暗孔外观；背衬厚度/深度为查看估计，隐藏硬件和真实安装关系未知，不做制造配合认定。",
+      "sourceIds": [
+        "front-back"
+      ],
+      "method": "真实生产查看器12姿态，旧部件矩阵/锚点/实际相机逐值保持；两metadata独立重建逐字节一致，源图可见暗部恢复。",
+      "notes": "追加到after33e4知识包之后；原20事实、全部sources/rawassets/fetchedAt不变，不修订旧历史结论。"
     }
   ],
   "sources": [
