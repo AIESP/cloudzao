@@ -488,6 +488,87 @@
         "depthMm": 3
       },
       "notes": "New visual socket uses the existing CAD opening; it does not establish mating tolerance, pin order or electrical support."
+    },
+    {
+      "id": "bottom-grille-recess-shade",
+      "kind": "box",
+      "color": "#101618",
+      "basis": "source-supported estimated visible appearance",
+      "sourceIds": [
+        "manufacturer-cad",
+        "plus-hands-on-0667"
+      ],
+      "geometry": {
+        "sizeMm": [
+          17.8,
+          0.05,
+          1.8
+        ],
+        "centerMm": [
+          20.1,
+          -60,
+          0
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
+    },
+    {
+      "id": "top-aperture-recess-shade-0",
+      "kind": "box",
+      "color": "#101618",
+      "basis": "source-supported estimated visible appearance",
+      "sourceIds": [
+        "manufacturer-cad",
+        "plus-hands-on-0669"
+      ],
+      "geometry": {
+        "sizeMm": [
+          1.6,
+          0.05,
+          1.6
+        ],
+        "centerMm": [
+          -15,
+          60,
+          0
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
+    },
+    {
+      "id": "top-aperture-recess-shade-1",
+      "kind": "box",
+      "color": "#101618",
+      "basis": "source-supported estimated visible appearance",
+      "sourceIds": [
+        "manufacturer-cad",
+        "plus-hands-on-0669"
+      ],
+      "geometry": {
+        "sizeMm": [
+          1.6,
+          0.05,
+          1.6
+        ],
+        "centerMm": [
+          15,
+          60,
+          0
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
     }
   ],
   "referencePhotos": [
@@ -579,6 +660,15 @@
         "title": "INK4 Plus owner review and tray observation",
         "checkedAt": "2026-12-01",
         "kind": "owner-observation"
+      },
+      {
+        "id": "plus-hands-on-0669",
+        "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050669-17954092598861880410957.jpg",
+        "sha256": "ed1aa683d68258eefe322de4187e55d80fe62a613965d9dbd5798a86e437e8ce",
+        "bytes": 339561,
+        "fetchedAt": "2026-12-01T10:23:27.186623+00:00",
+        "status": "fetched",
+        "notes": "Fixed same-SKU top photo retained in original round2 source archive. No new fetch or function attribution."
       }
     ],
     "postprocess": {
@@ -598,7 +688,8 @@
     "显示有效区及盖板印刷标记依据官方照片/屏幕标称对角线推算，不代表内部器件或触摸坐标已校准。",
     "厂家外观模型不含可核验的完整PCB布局；内部为UNKNOWN空白占位，不将不明CAD细节冒称具体电子器件。",
     "尚未与实物/独立尺寸图完成完整1:1验收；侧键物理顺序未绑定电气控制。",
-    "MakerWorld模型为CC BY-NC 4.0；独立于代码仓库的MIT许可证。"
+    "MakerWorld模型为CC BY-NC 4.0；独立于代码仓库的MIT许可证。",
+    "Correct nine bright bottom grille holes and two top apertures to the dark recessed appearance in same-SKU hands-on photographs; retain native CAD and all existing anchors. Nominal photo-supported visible appearance only; manufacturing, insertion, hidden BOM and guest execution remain independent and unverified."
   ],
   "artifacts": {
     "source.step": "1b7de09079b4cffdfac438181294385935ff89cfe45c200c1c3aca3ff05fd2d5",

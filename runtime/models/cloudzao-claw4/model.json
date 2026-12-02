@@ -78,7 +78,12 @@
           "usb-port-rim",
           "usb-cavity-floor",
           "usb-contact-tongue",
-          "expansion-cavity-back"
+          "expansion-cavity-back",
+          "expansion-visible-row-web",
+          "expansion-visible-column-web-0",
+          "expansion-visible-column-web-1",
+          "expansion-visible-column-web-2",
+          "expansion-visible-column-web-3"
         ],
         "offsetMm": [
           0,
@@ -975,6 +980,136 @@
           0
         ]
       }
+    },
+    {
+      "id": "expansion-visible-row-web",
+      "kind": "box",
+      "color": "#737b79",
+      "basis": "source-supported estimated visible appearance",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "geometry": {
+        "sizeMm": [
+          0.35,
+          8.7,
+          0.22
+        ],
+        "centerMm": [
+          -39.65,
+          5.8,
+          0
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+    },
+    {
+      "id": "expansion-visible-column-web-0",
+      "kind": "box",
+      "color": "#737b79",
+      "basis": "source-supported estimated visible appearance",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "geometry": {
+        "sizeMm": [
+          0.35,
+          0.25,
+          2.9
+        ],
+        "centerMm": [
+          -39.65,
+          3.1,
+          0
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+    },
+    {
+      "id": "expansion-visible-column-web-1",
+      "kind": "box",
+      "color": "#737b79",
+      "basis": "source-supported estimated visible appearance",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "geometry": {
+        "sizeMm": [
+          0.35,
+          0.25,
+          2.9
+        ],
+        "centerMm": [
+          -39.65,
+          4.9,
+          0
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+    },
+    {
+      "id": "expansion-visible-column-web-2",
+      "kind": "box",
+      "color": "#737b79",
+      "basis": "source-supported estimated visible appearance",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "geometry": {
+        "sizeMm": [
+          0.35,
+          0.25,
+          2.9
+        ],
+        "centerMm": [
+          -39.65,
+          6.7,
+          0
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+    },
+    {
+      "id": "expansion-visible-column-web-3",
+      "kind": "box",
+      "color": "#737b79",
+      "basis": "source-supported estimated visible appearance",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "geometry": {
+        "sizeMm": [
+          0.35,
+          0.25,
+          2.9
+        ],
+        "centerMm": [
+          -39.65,
+          8.5,
+          0
+        ]
+      },
+      "material": {
+        "roughness": 0.95,
+        "metalness": 0
+      },
+      "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
     }
   ],
   "referencePhotos": [
@@ -1156,7 +1291,8 @@
     "内部PCB厚1mm和73mm方形轮廓均是占位估算，展开仅便于识别UNKNOWN。",
     "接口插口坐标/深度来自图片估算，无完整逐针证据，禁止显示已连接线缆。",
     "背面logo为独立印刷面，外壳变色不修改印刷、玻璃或摄像头材质。",
-    "底边按本SKU官网布局图补14个扬声孔、2个用途未知孔、SIM+TF托盘壳体避让与退卡孔；孔径、节距、深度和隐藏结构仍为图像估算，未知孔未冒称BOOT。"
+    "底边按本SKU官网布局图补14个扬声孔、2个用途未知孔、SIM+TF托盘壳体避让与退卡孔；孔径、节距、深度和隐藏结构仍为图像估算，未知孔未冒称BOOT。",
+    "Replace undivided blank expansion cavity appearance with manufacturer-image-supported recessed two-row web pattern; exact pin count/type/pitch remains unresolved and no electrical semantics are added. Nominal photo-supported visible appearance only; manufacturing, insertion, hidden BOM and guest execution remain independent and unverified."
   ],
   "reviewViews": {
     "front": {

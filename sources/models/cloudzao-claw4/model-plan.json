@@ -811,5 +811,154 @@
     "physicalDisplay": true,
     "reason": "Source-based exterior approximation; MIPI-DSI and this board are unimplemented."
   },
-  "representationScope": "Approximate exterior from official product illustrations. UNKNOWN board is a placeholder. No measured manufacturing surfaces or functioning electronics are implied."
+  "representationScope": "Approximate exterior from official product illustrations. UNKNOWN board is a placeholder. No measured manufacturing surfaces or functioning electronics are implied.",
+  "visibleExteriorFollowup": {
+    "baselineModelSha256": "11d7632ec9a5f4c5fa0444d67f69e6e08df2f7c3c026368a1c88c91966cbca8c",
+    "baselinePlanSha256": "8669b8052a90fdaf788efd5529d9a352ed15cfda2ab7ee751501794707075691",
+    "scope": "Replace undivided blank expansion cavity appearance with manufacturer-image-supported recessed two-row web pattern; exact pin count/type/pitch remains unresolved and no electrical semantics are added.",
+    "addDerivedParts": [
+      {
+        "id": "expansion-visible-row-web",
+        "kind": "box",
+        "color": "#737b79",
+        "basis": "source-supported estimated visible appearance",
+        "sourceIds": [
+          "claw4-manual-01-20261201"
+        ],
+        "geometry": {
+          "sizeMm": [
+            0.35,
+            8.7,
+            0.22
+          ],
+          "centerMm": [
+            -39.65,
+            5.8,
+            0
+          ]
+        },
+        "material": {
+          "roughness": 0.95,
+          "metalness": 0
+        },
+        "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+      },
+      {
+        "id": "expansion-visible-column-web-0",
+        "kind": "box",
+        "color": "#737b79",
+        "basis": "source-supported estimated visible appearance",
+        "sourceIds": [
+          "claw4-manual-01-20261201"
+        ],
+        "geometry": {
+          "sizeMm": [
+            0.35,
+            0.25,
+            2.9
+          ],
+          "centerMm": [
+            -39.65,
+            3.1,
+            0
+          ]
+        },
+        "material": {
+          "roughness": 0.95,
+          "metalness": 0
+        },
+        "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+      },
+      {
+        "id": "expansion-visible-column-web-1",
+        "kind": "box",
+        "color": "#737b79",
+        "basis": "source-supported estimated visible appearance",
+        "sourceIds": [
+          "claw4-manual-01-20261201"
+        ],
+        "geometry": {
+          "sizeMm": [
+            0.35,
+            0.25,
+            2.9
+          ],
+          "centerMm": [
+            -39.65,
+            4.9,
+            0
+          ]
+        },
+        "material": {
+          "roughness": 0.95,
+          "metalness": 0
+        },
+        "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+      },
+      {
+        "id": "expansion-visible-column-web-2",
+        "kind": "box",
+        "color": "#737b79",
+        "basis": "source-supported estimated visible appearance",
+        "sourceIds": [
+          "claw4-manual-01-20261201"
+        ],
+        "geometry": {
+          "sizeMm": [
+            0.35,
+            0.25,
+            2.9
+          ],
+          "centerMm": [
+            -39.65,
+            6.7,
+            0
+          ]
+        },
+        "material": {
+          "roughness": 0.95,
+          "metalness": 0
+        },
+        "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+      },
+      {
+        "id": "expansion-visible-column-web-3",
+        "kind": "box",
+        "color": "#737b79",
+        "basis": "source-supported estimated visible appearance",
+        "sourceIds": [
+          "claw4-manual-01-20261201"
+        ],
+        "geometry": {
+          "sizeMm": [
+            0.35,
+            0.25,
+            2.9
+          ],
+          "centerMm": [
+            -39.65,
+            8.5,
+            0
+          ]
+        },
+        "material": {
+          "roughness": 0.95,
+          "metalness": 0
+        },
+        "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+      }
+    ],
+    "replay": "Run build-visible-afters.py against exact baseline assets; preexisting plan fields describe historical producer stage and are preserved, not silently rewritten as current final values.",
+    "inspectionCarrier": "same existing unknown-pcb inspection group as expansion-cavity-back",
+    "preserve": [
+      "binary",
+      "parts",
+      "connectorAnchors",
+      "screen",
+      "sourceTransform",
+      "existing derived parts",
+      "catalog",
+      "runtime permissions"
+    ]
+  }
 }

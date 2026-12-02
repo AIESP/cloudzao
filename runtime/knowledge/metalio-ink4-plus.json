@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "readme"
   ],
-  "updatedAt": "2026-12-01T17:55:08Z",
+  "updatedAt": "2026-12-02T04:55:06Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "CloudZao",
@@ -426,6 +426,127 @@
       ],
       "method": "读取 model.json、最终网格及 numeric-checks.json 的中心/四边采样、开口轴线和背托覆盖量。",
       "notes": "显示有效区、玻璃/盖板、屏幕模组及前光的真实厚度与固定支撑未获证实。"
+    },
+    {
+      "id": "visible-mouth-current-binding-e697-after",
+      "label": "候选口面外观与当前派生文件绑定（取代旧当前文件断言）",
+      "value": {
+        "supersedesClaim": "model-artifact-binding-round04.value.modelJsonSha256 as current file identity only; original historical fact preserved",
+        "baselineCore": "e6977a60a28c5e2273d4c8bd27ea0b618b6bb609",
+        "beforeModelJsonSha256": "e53b3bf64d7ed23a2ecb43948865aab08cc882821644f5292914f4f3825d4355",
+        "modelJsonSha256": "606f788df1c326f9e7535f116ca0f79068f21c9f9d52298c28bfa1b7ba2a5f45",
+        "modelUrl": "./assets/metalio-ink4-plus/model.json",
+        "binaryUrl": "./assets/metalio-ink4-plus/geometry.bin",
+        "storedBinarySha256": "50ae04a79f2b0c4d90a84635b67f17fb8175e51d65dafddbf1c9609015012330",
+        "decodedBinarySha256": "50ae04a79f2b0c4d90a84635b67f17fb8175e51d65dafddbf1c9609015012330",
+        "binaryCompression": "none",
+        "evidenceCommit": "83353b16765cbdf1f5d2fb79be9b9d293f056076",
+        "sourceAssetPlanSha256": "b795f8ae2f0461ab417033399247fa280de16604fc35321a49c9d200b98014d4",
+        "visibleAppearance": "原生九个底孔和两个顶孔的暗腔可见表现；新增哑光暗衬在外口后约1.095mm，深度为作者展示估算，不表示真实speaker/mic等器件。",
+        "addedDerivedParts": [
+          {
+            "id": "bottom-grille-recess-shade",
+            "kind": "box",
+            "color": "#101618",
+            "basis": "source-supported estimated visible appearance",
+            "sourceIds": [
+              "manufacturer-cad",
+              "plus-hands-on-0667"
+            ],
+            "geometry": {
+              "sizeMm": [
+                17.8,
+                0.05,
+                1.8
+              ],
+              "centerMm": [
+                20.1,
+                -60,
+                0
+              ]
+            },
+            "material": {
+              "roughness": 0.95,
+              "metalness": 0
+            },
+            "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
+          },
+          {
+            "id": "top-aperture-recess-shade-0",
+            "kind": "box",
+            "color": "#101618",
+            "basis": "source-supported estimated visible appearance",
+            "sourceIds": [
+              "manufacturer-cad",
+              "plus-hands-on-0669"
+            ],
+            "geometry": {
+              "sizeMm": [
+                1.6,
+                0.05,
+                1.6
+              ],
+              "centerMm": [
+                -15,
+                60,
+                0
+              ]
+            },
+            "material": {
+              "roughness": 0.95,
+              "metalness": 0
+            },
+            "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
+          },
+          {
+            "id": "top-aperture-recess-shade-1",
+            "kind": "box",
+            "color": "#101618",
+            "basis": "source-supported estimated visible appearance",
+            "sourceIds": [
+              "manufacturer-cad",
+              "plus-hands-on-0669"
+            ],
+            "geometry": {
+              "sizeMm": [
+                1.6,
+                0.05,
+                1.6
+              ],
+              "centerMm": [
+                15,
+                60,
+                0
+              ]
+            },
+            "material": {
+              "roughness": 0.95,
+              "metalness": 0
+            },
+            "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
+          }
+        ],
+        "nativeTrianglesAndBinaryUnchanged": true,
+        "allOriginalSourceFramesUnchanged": true,
+        "catalogAndRuntimePermissionsUnchanged": true,
+        "physicalStackVerified": false,
+        "fullPhysicalAssemblyVerified": false,
+        "guestExecuted": false,
+        "evidencePaths": [
+          "docs/platform/evidence/ports-cloudzao-20261201/visual-closure-e697/independent-afters/metalio-ink4-plus/change-plan.json",
+          "docs/platform/evidence/ports-cloudzao-20261201/visual-closure-e697/independent-afters/metalio-ink4-plus/checks.json",
+          "docs/platform/evidence/ports-cloudzao-20261201/visual-closure-e697/independent-afters/metalio-ink4-plus/public-evidence-manifest.json"
+        ]
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "manufacturer-cad",
+        "plus-hands-on-0667",
+        "plus-hands-on-0669"
+      ],
+      "method": "对固定Git候选的model/plan逐字节SHA绑定；同相机真实普通界面before/after及production loader入口射线/inspection复位验收；不重签旧固件或GPU收据。",
+      "uncertainty": "原生CAD孔位不改；暗衬位置/深度仅照片支持的展示估算，不是制造/插合认证。孔用途未知不推断功能。",
+      "notes": "仅在明确前置资产after全部采用后接入本知识after。原事实/来源/rawassets/UTC、未知项及历史相交/屏幕层叠限制保留。"
     }
   ],
   "sources": [
@@ -701,6 +822,20 @@
       "checkedAt": "2026-12-01",
       "kind": "owner-observation",
       "notes": "此前实际抓取的时间、字节数与哈希保留在模型来源/采集回执中，但未保留可核验原始正文文件。本知识记录按 linked 提供，不虚构 archiveName 或再次抓取。"
+    },
+    {
+      "id": "plus-hands-on-0669",
+      "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050669-17954092598861880410957.jpg",
+      "resolvedUrl": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050669-17954092598861880410957.jpg",
+      "fetchedAt": "2026-12-01T10:23:27.186623Z",
+      "bytes": 339561,
+      "sha256": "ed1aa683d68258eefe322de4187e55d80fe62a613965d9dbd5798a86e437e8ce",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "title": "INK4 Plus original top photograph",
+      "checkedAt": "2026-12-01",
+      "kind": "product-photo",
+      "archiveName": "plus-hands-on-0669.jpg"
     }
   ],
   "assets": [

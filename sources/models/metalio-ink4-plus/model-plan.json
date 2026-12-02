@@ -315,5 +315,105 @@
     "厂家外观模型不含可核验的完整PCB布局；内部为UNKNOWN空白占位，不将不明CAD细节冒称具体电子器件。",
     "尚未与实物/独立尺寸图完成完整1:1验收；侧键物理顺序未绑定电气控制。",
     "MakerWorld模型为CC BY-NC 4.0；独立于代码仓库的MIT许可证。"
-  ]
+  ],
+  "visibleExteriorFollowup": {
+    "baselineModelSha256": "e53b3bf64d7ed23a2ecb43948865aab08cc882821644f5292914f4f3825d4355",
+    "baselinePlanSha256": "d6a0ffae8919a61735211e39cf4fb9fd1ebe985b5769bb4c23baa99077635fe2",
+    "scope": "Correct nine bright bottom grille holes and two top apertures to the dark recessed appearance in same-SKU hands-on photographs; retain native CAD and all existing anchors.",
+    "addDerivedParts": [
+      {
+        "id": "bottom-grille-recess-shade",
+        "kind": "box",
+        "color": "#101618",
+        "basis": "source-supported estimated visible appearance",
+        "sourceIds": [
+          "manufacturer-cad",
+          "plus-hands-on-0667"
+        ],
+        "geometry": {
+          "sizeMm": [
+            17.8,
+            0.05,
+            1.8
+          ],
+          "centerMm": [
+            20.1,
+            -60,
+            0
+          ]
+        },
+        "material": {
+          "roughness": 0.95,
+          "metalness": 0
+        },
+        "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
+      },
+      {
+        "id": "top-aperture-recess-shade-0",
+        "kind": "box",
+        "color": "#101618",
+        "basis": "source-supported estimated visible appearance",
+        "sourceIds": [
+          "manufacturer-cad",
+          "plus-hands-on-0669"
+        ],
+        "geometry": {
+          "sizeMm": [
+            1.6,
+            0.05,
+            1.6
+          ],
+          "centerMm": [
+            -15,
+            60,
+            0
+          ]
+        },
+        "material": {
+          "roughness": 0.95,
+          "metalness": 0
+        },
+        "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
+      },
+      {
+        "id": "top-aperture-recess-shade-1",
+        "kind": "box",
+        "color": "#101618",
+        "basis": "source-supported estimated visible appearance",
+        "sourceIds": [
+          "manufacturer-cad",
+          "plus-hands-on-0669"
+        ],
+        "geometry": {
+          "sizeMm": [
+            1.6,
+            0.05,
+            1.6
+          ],
+          "centerMm": [
+            15,
+            60,
+            0
+          ]
+        },
+        "material": {
+          "roughness": 0.95,
+          "metalness": 0
+        },
+        "notes": "Recess shade only, 1.095mm behind the retained native outer mouth plane; depth is an author viewing estimate. No speaker/microphone/electronic body, contact, function or permission inferred. Native drilled mouths and wall triangles remain unchanged."
+      }
+    ],
+    "replay": "Run build-visible-afters.py against exact baseline assets; preexisting plan fields describe historical producer stage and are preserved, not silently rewritten as current final values.",
+    "inspectionCarrier": "stationary native shell-rim",
+    "preserve": [
+      "binary",
+      "parts",
+      "connectorAnchors",
+      "screen",
+      "sourceTransform",
+      "existing derived parts",
+      "catalog",
+      "runtime permissions"
+    ]
+  }
 }

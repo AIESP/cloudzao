@@ -9,7 +9,7 @@
     "claw4-readme",
     "claw4-board"
   ],
-  "updatedAt": "2026-12-01T17:55:08Z",
+  "updatedAt": "2026-12-02T04:55:06Z",
   "hardwareRevision": "unspecified physical revision; pinned default NV3051F build",
   "identity": {
     "manufacturer": "CloudZao",
@@ -502,6 +502,174 @@
       "method": "读取 model.json、最终网格及 numeric-checks.json 的中心/四边采样、开口轴线和背托覆盖量。",
       "notes": "显示有效区、玻璃/盖板、屏幕模组及前光的真实厚度与固定支撑未获证实。",
       "uncertainty": "基于宣传图/官网产品图的展示模型；文件哈希确定，实体尺寸、深度与装配公差未标定。"
+    },
+    {
+      "id": "visible-mouth-current-binding-e697-after",
+      "label": "候选口面外观与当前派生文件绑定（取代旧当前文件断言）",
+      "value": {
+        "supersedesClaim": "model-artifact-binding-round04.value.modelJsonSha256 as current file identity only; original historical fact preserved",
+        "baselineCore": "e6977a60a28c5e2273d4c8bd27ea0b618b6bb609",
+        "beforeModelJsonSha256": "11d7632ec9a5f4c5fa0444d67f69e6e08df2f7c3c026368a1c88c91966cbca8c",
+        "modelJsonSha256": "64fcbed40731079d06aea6e37067fe2c5c493e7b996c1f42cf5ddf8200bc7de7",
+        "modelUrl": "./assets/cloudzao-claw4/model.json",
+        "binaryUrl": "./assets/cloudzao-claw4/geometry.bin.gz",
+        "storedBinarySha256": "2f665fa33a446b30399fddff1d112931edb9de9c2df8adbfc913c9271c797d4c",
+        "decodedBinarySha256": "4886dd75eaa8da3170346a8eef841cc9542839cdf20e2db542abb2b93f3178c2",
+        "binaryCompression": "gzip",
+        "evidenceCommit": "0f1c6c8fe438a2d8d08df4886c0719f2ab2068ba",
+        "sourceAssetPlanSha256": "cf83f47e4a162110bbef4bea101d23010907fbc9ad054114b5d975e17a5b88ae",
+        "visibleAppearance": "原9×3.2mm扩展口内补双排分格的可见隔筋；名义两排五格是低清照片图案的视觉近似，不代表十针/触点数、节距、连接器型号或协议。",
+        "addedDerivedParts": [
+          {
+            "id": "expansion-visible-row-web",
+            "kind": "box",
+            "color": "#737b79",
+            "basis": "source-supported estimated visible appearance",
+            "sourceIds": [
+              "claw4-manual-01-20261201"
+            ],
+            "geometry": {
+              "sizeMm": [
+                0.35,
+                8.7,
+                0.22
+              ],
+              "centerMm": [
+                -39.65,
+                5.8,
+                0
+              ]
+            },
+            "material": {
+              "roughness": 0.95,
+              "metalness": 0
+            },
+            "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+          },
+          {
+            "id": "expansion-visible-column-web-0",
+            "kind": "box",
+            "color": "#737b79",
+            "basis": "source-supported estimated visible appearance",
+            "sourceIds": [
+              "claw4-manual-01-20261201"
+            ],
+            "geometry": {
+              "sizeMm": [
+                0.35,
+                0.25,
+                2.9
+              ],
+              "centerMm": [
+                -39.65,
+                3.1,
+                0
+              ]
+            },
+            "material": {
+              "roughness": 0.95,
+              "metalness": 0
+            },
+            "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+          },
+          {
+            "id": "expansion-visible-column-web-1",
+            "kind": "box",
+            "color": "#737b79",
+            "basis": "source-supported estimated visible appearance",
+            "sourceIds": [
+              "claw4-manual-01-20261201"
+            ],
+            "geometry": {
+              "sizeMm": [
+                0.35,
+                0.25,
+                2.9
+              ],
+              "centerMm": [
+                -39.65,
+                4.9,
+                0
+              ]
+            },
+            "material": {
+              "roughness": 0.95,
+              "metalness": 0
+            },
+            "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+          },
+          {
+            "id": "expansion-visible-column-web-2",
+            "kind": "box",
+            "color": "#737b79",
+            "basis": "source-supported estimated visible appearance",
+            "sourceIds": [
+              "claw4-manual-01-20261201"
+            ],
+            "geometry": {
+              "sizeMm": [
+                0.35,
+                0.25,
+                2.9
+              ],
+              "centerMm": [
+                -39.65,
+                6.7,
+                0
+              ]
+            },
+            "material": {
+              "roughness": 0.95,
+              "metalness": 0
+            },
+            "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+          },
+          {
+            "id": "expansion-visible-column-web-3",
+            "kind": "box",
+            "color": "#737b79",
+            "basis": "source-supported estimated visible appearance",
+            "sourceIds": [
+              "claw4-manual-01-20261201"
+            ],
+            "geometry": {
+              "sizeMm": [
+                0.35,
+                0.25,
+                2.9
+              ],
+              "centerMm": [
+                -39.65,
+                8.5,
+                0
+              ]
+            },
+            "material": {
+              "roughness": 0.95,
+              "metalness": 0
+            },
+            "notes": "Nominal visual web pattern from low-resolution own-SKU manufacturer manual; two rows with five estimated visible bays is an appearance approximation, NOT a measurement or claim of ten pins/contacts. Exact sub-division count, pitch, connector type and hidden contacts remain unknown. Webs are recessed 0.175mm behind existing mouth plane; all original anchors/samples and permission remain unchanged."
+          }
+        ],
+        "nativeTrianglesAndBinaryUnchanged": true,
+        "allOriginalSourceFramesUnchanged": true,
+        "catalogAndRuntimePermissionsUnchanged": true,
+        "physicalStackVerified": false,
+        "fullPhysicalAssemblyVerified": false,
+        "guestExecuted": false,
+        "evidencePaths": [
+          "docs/platform/evidence/ports-cloudzao-20261201/visual-closure-e697/independent-afters/cloudzao-claw4/change-plan.json",
+          "docs/platform/evidence/ports-cloudzao-20261201/visual-closure-e697/independent-afters/cloudzao-claw4/checks.json",
+          "docs/platform/evidence/ports-cloudzao-20261201/visual-closure-e697/independent-afters/cloudzao-claw4/public-evidence-manifest.json"
+        ]
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "claw4-manual-01-20261201"
+      ],
+      "method": "对固定Git候选的model/plan逐字节SHA绑定；同相机真实普通界面before/after及production loader入口射线/inspection复位验收；不重签旧固件或GPU收据。",
+      "uncertainty": "分格数、隔筋厚度和凹入深度是作者估算；真实针数、节距、触点与型号仍未知。原口外向法线和载体/权限保持。",
+      "notes": "仅在明确前置资产after全部采用后接入本知识after。原事实/来源/rawassets/UTC、未知项及历史相交/屏幕层叠限制保留。"
     }
   ],
   "revisions": [],

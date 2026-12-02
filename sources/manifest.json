@@ -90,8 +90,8 @@
     },
     {
       "path": "web/platform/assets/cloudzao-claw4/model-plan.json",
-      "sha256": "8669b8052a90fdaf788efd5529d9a352ed15cfda2ab7ee751501794707075691",
-      "bytes": 21697,
+      "sha256": "42ea78f78b2fdd21b38fc2680c014fad44c2d200abbbd2c60f5a9b0749aa91fd",
+      "bytes": 27492,
       "mode": 420,
       "storage": {
         "module": "cloudzao-sources",
@@ -120,8 +120,8 @@
     },
     {
       "path": "web/platform/assets/metalio-ink4-plus/model-plan.json",
-      "sha256": "d6a0ffae8919a61735211e39cf4fb9fd1ebe985b5769bb4c23baa99077635fe2",
-      "bytes": 7208,
+      "sha256": "babc286e09e3634a1ac18a5730a3076b21f8270f3578d6beea0b00b95e30a624",
+      "bytes": 10606,
       "mode": 420,
       "storage": {
         "module": "cloudzao-sources",
@@ -218,6 +218,16 @@
         "module": "cloudzao-sources",
         "path": "objects/0b/0b3048cbd8b71bd357f7d7529b1094d4f9e27272cb087e72e57571e69edca501.stl"
       }
+    },
+    {
+      "path": "web/platform/assets/metalio-ink4-plus/plus-hands-on-0669.jpg",
+      "sha256": "ed1aa683d68258eefe322de4187e55d80fe62a613965d9dbd5798a86e437e8ce",
+      "bytes": 339561,
+      "mode": 420,
+      "storage": {
+        "module": "cloudzao-sources",
+        "path": "objects/ed/ed1aa683d68258eefe322de4187e55d80fe62a613965d9dbd5798a86e437e8ce.jpg"
+      }
     }
   ],
   "dependencies": [],
@@ -261,6 +271,11 @@
       "path": "shared/model-owners.json",
       "sha256": "a9986e71dda2b3a886a2281d061d594cffcee99245144150fe1b5cf9528e07db",
       "bytes": 507
+    },
+    {
+      "path": "shared/source-archives-round07-final47.json",
+      "sha256": "a0a65432f868364e1b9070a389baee96b1b804a4a4fec3cb7ea2c0b0e2c0c399",
+      "bytes": 1030
     }
   ]
 }

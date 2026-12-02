@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "kind": "full-source-archive-alias-registry",
+  "scope": "Exact source receipt and stored body ownership. Historical fetch timestamps preserved; no new fetch, runtime authority or hardware completion claim.",
+  "aliases": [
+    {
+      "productId": "metalio-ink4-plus",
+      "url": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050669-17954092598861880410957.jpg",
+      "resolvedUrl": "https://genk.mediacdn.vn/139269124445442048/2026/11/23/metalio-4plusp1050669-17954092598861880410957.jpg",
+      "archiveName": "plus-hands-on-0669.jpg",
+      "fetchedAt": "2026-12-01T10:23:27.186623+00:00",
+      "sha256": "ed1aa683d68258eefe322de4187e55d80fe62a613965d9dbd5798a86e437e8ce",
+      "bytes": 339561,
+      "status": "fetched",
+      "mediaType": "image/jpeg",
+      "storage": {
+        "module": "cloudzao-sources",
+        "path": "objects/ed/ed1aa683d68258eefe322de4187e55d80fe62a613965d9dbd5798a86e437e8ce.jpg"
+      },
+      "sourceId": "plus-hands-on-0669"
+    }
+  ]
+}

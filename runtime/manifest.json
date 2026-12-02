@@ -149,8 +149,8 @@
     },
     {
       "path": "web/platform/assets/cloudzao-claw4/model.json",
-      "sha256": "11d7632ec9a5f4c5fa0444d67f69e6e08df2f7c3c026368a1c88c91966cbca8c",
-      "bytes": 47780,
+      "sha256": "64fcbed40731079d06aea6e37067fe2c5c493e7b996c1f42cf5ddf8200bc7de7",
+      "bytes": 52909,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
@@ -278,8 +278,8 @@
     },
     {
       "path": "web/platform/assets/metalio-ink4-plus/model.json",
-      "sha256": "e53b3bf64d7ed23a2ecb43948865aab08cc882821644f5292914f4f3825d4355",
-      "bytes": 18208,
+      "sha256": "606f788df1c326f9e7535f116ca0f79068f21c9f9d52298c28bfa1b7ba2a5f45",
+      "bytes": 21362,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
@@ -462,8 +462,8 @@
     },
     {
       "path": "web/platform/knowledge/cloudzao-claw4.json",
-      "sha256": "82c8c54c5e1bf243a965a63adcb8978dba07bb6f1a45bdf72a80e15088dae9ed",
-      "bytes": 27222,
+      "sha256": "02124fcbdec6b14a90ecc488a4c2a5837cc43c5c26c2f3938526616f1ad3b2d8",
+      "bytes": 35311,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
@@ -485,8 +485,8 @@
     },
     {
       "path": "web/platform/knowledge/metalio-ink4-plus.json",
-      "sha256": "4497a45e5386caa7083ec79dd597755388a73cb2426c6af836e5452224b28a11",
-      "bytes": 30252,
+      "sha256": "9a9edda83e757be69c6866cac85d10dfb60dbe32b97deced9905e9c6815ad4ed",
+      "bytes": 36534,
       "mode": 420,
       "storage": {
         "module": "cloudzao-runtime",
